@@ -4,6 +4,10 @@
 
 <br/>
 
+<img src="https://github.com/powaromkar691-del.png?size=180" width="120" alt="Omkar Powar GitHub profile photo" />
+
+<br/>
+
 <a href="https://www.linkedin.com/in/omkarpowar1/">
   <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>

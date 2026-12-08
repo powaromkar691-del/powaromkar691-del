@@ -1,29 +1,122 @@
-<html xmlns="http://www.w3.org/1999/xhtml"><head><style>html, body { height: 100% } parsererror + svg { width: 100%; height: 100% }</style></head><body><parsererror style="display: block; white-space: pre; border: 2px solid #c77; padding: 0 1em 0 1em; margin: 1em; background-color: #fdd; color: black"><h3>This page contains the following errors:</h3><div style="font-family:monospace;font-size:12px">error on line 47 at column 154: xmlParseEntityRef: no name
-</div><h3>Below is a rendering of the page up to the first error.</h3></parsererror><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="854" height="190" style="z-index:1;position:relative" viewBox="0 0 854 190">
-        <style>
-      .text {   font-size: 48px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 15px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
-      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
-    </style>
-        <defs>
-              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#0F172A"/><stop offset="45%" stop-color="#164E63"/><stop offset="100%" stop-color="#2563EB"/>
-              </linearGradient>
-            </defs>
-        
-      <g transform="translate(427, 95) scale(1, 1) translate(-427, -95)">
-        <path d="" fill="url(#linear)" opacity="0.4">
-          <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcmod="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z;M0 0L 0 135Q 213.5 150 427 130T 854 120L 854 0 Z;M0 0L 0 155Q 213.5 125 427 155T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z">
-          </animate>
-        </path>
-        <path d="" fill="url(#linear)" opacity="0.4">
-          <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcmod="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z;M0 0L 0 140Q 213.5 110 427 110T 854 130L 854 0 Z;M0 0L 0 135Q 213.5 115 427 140T 854 155L 854 0 Z;M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z">
-          </animate>
-        </path>
-      </g>
-         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="38%" class="text" style="fill:#FFFFFF;" stroke="#none" stroke-width="1">OMKAR POWAR</text>
-        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="60%" class="desc" style="fill:#FFFFFF;"></text></svg></body></html>
 
----
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1200"
+  height="280"
+  viewBox="0 0 1200 280"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Omkar Powar - Profile Banner</title>
+  <desc id="description">
+    Animated blue and cyan gradient banner with the name Omkar Powar.
+  </desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#102c46"/>
+      <stop offset="100%" stop-color="#123d62"/>
+    </linearGradient>
+
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#background)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1050" cy="45" r="100"
+          fill="#2563eb" opacity="0.10"/>
+  <circle cx="150" cy="250" r="130"
+          fill="#06b6d4" opacity="0.08"/>
+
+  <!-- Animated waves -->
+  <path fill="url(#wave)" opacity="0.22">
+    <animate
+      attributeName="d"
+      dur="12s"
+      repeatCount="indefinite"
+      values="
+        M0 175 Q300 110 600 175 T1200 155 V280 H0 Z;
+        M0 150 Q300 210 600 145 T1200 180 V280 H0 Z;
+        M0 175 Q300 110 600 175 T1200 155 V280 H0 Z
+      "
+    />
+  </path>
+
+  <path fill="url(#wave)" opacity="0.16">
+    <animate
+      attributeName="d"
+      dur="16s"
+      repeatCount="indefinite"
+      values="
+        M0 205 Q300 145 600 205 T1200 190 V280 H0 Z;
+        M0 185 Q300 235 600 185 T1200 215 V280 H0 Z;
+        M0 205 Q300 145 600 205 T1200 190 V280 H0 Z
+      "
+    />
+  </path>
+
+  <!-- Decorative line -->
+  <rect x="440" y="76" width="320" height="3"
+        rx="2" fill="#22d3ee" opacity="0.8"
+        filter="url(#glow)"/>
+
+  <!-- Main heading -->
+  <text
+    x="600"
+    y="135"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="58"
+    font-weight="800"
+    letter-spacing="5"
+    fill="#ffffff"
+  >
+    OMKAR POWAR
+  </text>
+
+  <!-- Subtitle -->
+  <text
+    x="600"
+    y="177"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="19"
+    font-weight="500"
+    letter-spacing="3"
+    fill="#a5f3fc"
+  >
+    BUILDING • LEARNING • EXPLORING
+  </text>
+
+  <!-- Bottom accent -->
+  <text
+    x="600"
+    y="235"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="13"
+    letter-spacing="2"
+    fill="#94a3b8"
+  >
+    AI  /  SOFTWARE ENGINEERING  /  INNOVATION
+  </text>
+</svg>
+
 
 ## ✦ A little about me
 

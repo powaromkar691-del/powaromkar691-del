@@ -1,29 +1,27 @@
-<div align="center">
-
-<img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — building useful software with AI and systems" />
-
-<br/>
-
-<img src="https://github.com/powaromkar691-del.png?size=180" width="120" alt="Omkar Powar GitHub profile photo" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/omkarpowar1/">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
-<a href="https://github.com/powaromkar691-del">
-  <img src="https://img.shields.io/badge/FOLLOW-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=21&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=760&height=55&lines=Hey%2C+I'm+Omkar+%F0%9F%91%8B;I+build+things+that+actually+solve+problems.;AI+%C2%B7+Full-Stack+%C2%B7+Systems+%C2%B7+Optimization;Curious+mind.+Builder+energy.+Always+shipping." alt="Animated introduction" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=powaromkar691-del&style=flat&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><style>html, body { height: 100% } parsererror + svg { width: 100%; height: 100% }</style></head><body><parsererror style="display: block; white-space: pre; border: 2px solid #c77; padding: 0 1em 0 1em; margin: 1em; background-color: #fdd; color: black"><h3>This page contains the following errors:</h3><div style="font-family:monospace;font-size:12px">error on line 47 at column 154: xmlParseEntityRef: no name
+</div><h3>Below is a rendering of the page up to the first error.</h3></parsererror><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="854" height="190" style="z-index:1;position:relative" viewBox="0 0 854 190">
+        <style>
+      .text {   font-size: 48px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 15px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
+    </style>
+        <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0F172A"/><stop offset="45%" stop-color="#164E63"/><stop offset="100%" stop-color="#2563EB"/>
+              </linearGradient>
+            </defs>
+        
+      <g transform="translate(427, 95) scale(1, 1) translate(-427, -95)">
+        <path d="" fill="url(#linear)" opacity="0.4">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcmod="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="0s" values="M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z;M0 0L 0 135Q 213.5 150 427 130T 854 120L 854 0 Z;M0 0L 0 155Q 213.5 125 427 155T 854 120L 854 0 Z;M0 0L 0 110Q 213.5 150 427 120T 854 145L 854 0 Z">
+          </animate>
+        </path>
+        <path d="" fill="url(#linear)" opacity="0.4">
+          <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcmod="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z;M0 0L 0 140Q 213.5 110 427 110T 854 130L 854 0 Z;M0 0L 0 135Q 213.5 115 427 140T 854 155L 854 0 Z;M0 0L 0 125Q 213.5 170 427 140T 854 150L 854 0 Z">
+          </animate>
+        </path>
+      </g>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="38%" class="text" style="fill:#FFFFFF;" stroke="#none" stroke-width="1">OMKAR POWAR</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="60%" class="desc" style="fill:#FFFFFF;"></text></svg></body></html>
 
 ---
 

@@ -19,7 +19,6 @@
   <a href="https://github.com/powaromkar691-del?tab=repositories">📁 Browse all repositories</a><br/>
   <a href="https://github.com/powaromkar691-del?tab=stars">⭐ Explore starred projects</a><br/>
   <a href="https://www.linkedin.com/in/omkarpowar1/">💼 Connect on LinkedIn</a><br/>
-  <a href="mailto:omkarpowar@example.com">✉️ Get in touch</a>
   <br/><br/>
   <sub>Tip: Open any project card below to explore its repository.</sub>
 </details>

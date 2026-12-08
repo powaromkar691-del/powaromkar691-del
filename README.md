@@ -2,6 +2,28 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar profile banner" />
 </div>
 
+<div align="center">
+  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated 3D Omkar Powar wordmark" />
+  <p>
+    <a href="#-a-little-about-me">ABOUT</a> ·
+    <a href="#-things-ive-been-building">PROJECTS</a> ·
+    <a href="#-my-toolkit">STACK</a> ·
+    <a href="#-the-github-corner">GITHUB STATS</a> ·
+    <a href="https://www.linkedin.com/in/omkarpowar1/">CONNECT</a>
+  </p>
+</div>
+
+<details>
+  <summary><b>⚡ Quick profile menu — tap to explore</b></summary>
+  <br/>
+  <a href="https://github.com/powaromkar691-del?tab=repositories">📁 Browse all repositories</a><br/>
+  <a href="https://github.com/powaromkar691-del?tab=stars">⭐ Explore starred projects</a><br/>
+  <a href="https://www.linkedin.com/in/omkarpowar1/">💼 Connect on LinkedIn</a><br/>
+  <a href="mailto:omkarpowar@example.com">✉️ Get in touch</a>
+  <br/><br/>
+  <sub>Tip: Open any project card below to explore its repository.</sub>
+</details>
+
 
   
 

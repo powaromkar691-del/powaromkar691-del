@@ -120,7 +120,7 @@ I’m interested in meeting builders, developers and students working on useful 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/omkarpowar1/"><img src="https://img.shields.io/badge/LinkedIn-Omkar%20Powar-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn profile" /></a>
-<a href="https://img.shields.io/badge/Collaboration-Open-0F766E?style=flat-square&logo=handshake&logoColor=white"><img src="https://img.shields.io/badge/Collaboration-Open-0F766E?style=flat-square&logo=handshake&logoColor=white" alt="Open to collaboration" /></a>
+<a href="https://www.linkedin.com/in/omkarpowar1/"><img src="https://img.shields.io/badge/Collaboration-Open-0F766E?style=flat-square&logo=handshake&logoColor=white" alt="Open to collaboration" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0F172A,50:0EA5E9,100:2563EB" width="100%" alt="" />
 

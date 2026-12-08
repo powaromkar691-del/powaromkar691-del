@@ -1,37 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
-  <title id="title">Omkar Powar 3D animated wordmark</title>
-  <desc id="desc">A dimensional cyan and violet 3D wordmark with a subtle animated glow.</desc>
+  <title id="title">Animated 3D quotes</title>
+  <desc id="desc">Rotating motivational quotes in dimensional cyan, blue and violet typography.</desc>
   <defs>
     <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="0%" stop-color="#f0fdff"/>
       <stop offset="38%" stop-color="#67e8f9"/>
       <stop offset="72%" stop-color="#60a5fa"/>
       <stop offset="100%" stop-color="#c4b5fd"/>
-    </linearGradient>
-    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#312e81"/>
     </linearGradient>
     <filter id="softGlow" x="-30%" y="-50%" width="160%" height="200%">
       <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="1100" height="190" rx="18" fill="#0b1220" opacity=".0"/>
-  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900" letter-spacing="5">
-    <g fill="#111c3c" opacity=".95">
-      <text x="553" y="112">OMKAR POWAR</text>
-      <text x="551" y="110">OMKAR POWAR</text>
-      <text x="549" y="108">OMKAR POWAR</text>
-      <text x="547" y="106">OMKAR POWAR</text>
-      <text x="545" y="104">OMKAR POWAR</text>
-      <text x="543" y="102">OMKAR POWAR</text>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="900" letter-spacing="3">
+    <g opacity="1">
+      <g fill="#111c3c" opacity=".98">
+        <text x="555" y="105">STAY CURIOUS.</text>
+        <text x="553" y="103">STAY CURIOUS.</text>
+        <text x="551" y="101">STAY CURIOUS.</text>
+        <text x="549" y="99">STAY CURIOUS.</text>
+      </g>
+      <text x="546" y="96" fill="url(#face)" stroke="#a5f3fc" stroke-width="1.2" filter="url(#softGlow)">STAY CURIOUS.</text>
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.18;0.24;0.99;1" dur="16s" begin="0s" repeatCount="indefinite"/>
     </g>
-    <text x="540" y="99" fill="url(#face)" stroke="#a5f3fc" stroke-width="1.2" filter="url(#softGlow)">OMKAR POWAR</text>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
+
+    <g opacity="0">
+      <g fill="#111c3c" opacity=".98">
+        <text x="555" y="105">BUILD WHAT MATTERS.</text>
+        <text x="553" y="103">BUILD WHAT MATTERS.</text>
+        <text x="551" y="101">BUILD WHAT MATTERS.</text>
+        <text x="549" y="99">BUILD WHAT MATTERS.</text>
+      </g>
+      <text x="546" y="96" fill="url(#face)" stroke="#a5f3fc" stroke-width="1.2" filter="url(#softGlow)">BUILD WHAT MATTERS.</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.18;0.24;1" dur="16s" begin="4s" repeatCount="indefinite"/>
+    </g>
+
+    <g opacity="0">
+      <g fill="#111c3c" opacity=".98">
+        <text x="555" y="105">LEARN. BUILD. REPEAT.</text>
+        <text x="553" y="103">LEARN. BUILD. REPEAT.</text>
+        <text x="551" y="101">LEARN. BUILD. REPEAT.</text>
+        <text x="549" y="99">LEARN. BUILD. REPEAT.</text>
+      </g>
+      <text x="546" y="96" fill="url(#face)" stroke="#a5f3fc" stroke-width="1.2" filter="url(#softGlow)">LEARN. BUILD. REPEAT.</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.18;0.24;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+    </g>
+
+    <g opacity="0">
+      <g fill="#111c3c" opacity=".98">
+        <text x="555" y="105">TURN IDEAS INTO IMPACT.</text>
+        <text x="553" y="103">TURN IDEAS INTO IMPACT.</text>
+        <text x="551" y="101">TURN IDEAS INTO IMPACT.</text>
+        <text x="549" y="99">TURN IDEAS INTO IMPACT.</text>
+      </g>
+      <text x="546" y="96" fill="url(#face)" stroke="#a5f3fc" stroke-width="1.2" filter="url(#softGlow)">TURN IDEAS INTO IMPACT.</text>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.18;0.24;1" dur="16s" begin="12s" repeatCount="indefinite"/>
+    </g>
   </g>
+
   <path d="M260 133 H840" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" opacity=".65">
     <animate attributeName="opacity" values=".25;.9;.25" dur="3s" repeatCount="indefinite"/>
   </path>
-  <text x="550" y="160" text-anchor="middle" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="4">BUILD • EXPLORE • CREATE</text>
+  <text x="550" y="160" text-anchor="middle" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3">CURIOSITY OVER COMFORT • PROGRESS OVER PERFECTION</text>
 </svg>

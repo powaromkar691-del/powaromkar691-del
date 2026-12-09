@@ -57,11 +57,11 @@ Forecasts electricity demand and uses mathematical optimization to recommend cos
 
 ### [Interview Coach](https://github.com/powaromkar691-del/interview-coach)
 
-**Practice with a little more confidence.**
+**Turn interview practice into steady progress.**
 
-An AI-assisted interview preparation platform with mock interviews, resume analysis and actionable feedback.
+A preparation workspace for students and early-career candidates. Practice mock interviews, review feedback and reports, analyse your resume, work through technical questions, and follow a personalized learning roadmap.
 
-<code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>MongoDB</code>
+<code>React</code> <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>MongoDB</code> <code>Gemini</code>
 
 **[Live demo ↗](https://interview-coach-frontend-jz9i.onrender.com/)**
 

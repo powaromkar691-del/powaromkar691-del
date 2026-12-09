@@ -14,11 +14,11 @@
 </div>
 
 <details>
-  <summary><b>⚡ Quick profile menu — tap to explore</b></summary>
+  <summary><b>Quick profile menu — tap to explore</b></summary>
   <br/>
-  <a href="https://github.com/powaromkar691-del?tab=repositories">📁 Browse all repositories</a><br/>
-  <a href="https://github.com/powaromkar691-del?tab=stars">⭐ Explore starred projects</a><br/>
-  <a href="https://www.linkedin.com/in/omkarpowar1/">💼 Connect on LinkedIn</a><br/>
+  <a href="https://github.com/powaromkar691-del?tab=repositories">Browse all repositories</a><br/>
+  <a href="https://github.com/powaromkar691-del?tab=stars">Explore starred projects</a><br/>
+  <a href="https://www.linkedin.com/in/omkarpowar1/">Connect on LinkedIn</a><br/>
   <br/><br/>
   <sub>Tip: Open any project card below to explore its repository.</sub>
 </details>
@@ -27,24 +27,24 @@
   
 
 
-## ✦ A little about me
+## A little about me
 
 > **Building, breaking, learning, repeating.**
 
 I'm a Computer Science & Business Systems student at **TKIET (2025–2029)**, based in Kolhapur, India. I like turning ambitious ideas into useful products and exploring the space where **AI, software, data and real-world systems** meet.
 
-- ⚡ Building full-stack products and applied AI/ML projects.
-- 🧠 Interested in intelligent systems, optimization and cybersecurity.
-- 🌱 Currently leveling up in C++, computer networks, IoT and embedded systems.
-- 🤝 Open to collaborating with people who enjoy building meaningful things.
+- Building full-stack products and applied AI/ML projects.
+- Interested in intelligent systems, optimization and cybersecurity.
+- Currently leveling up in C++, computer networks, IoT and embedded systems.
+- Open to collaborating with people who enjoy building meaningful things.
 
-## 🚀 Things I've been building
+## Things I've been building
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [EnergyOpt](https://github.com/powaromkar691-del/EnergyOpt)
+### [EnergyOpt](https://github.com/powaromkar691-del/EnergyOpt)
 
 **Make energy usage smarter.**
 
@@ -55,7 +55,7 @@ Forecasts electricity demand and uses mathematical optimization to recommend cos
 </td>
 <td width="50%" valign="top">
 
-### 🎯 [Interview Coach](https://github.com/powaromkar691-del/interview-coach)
+### [Interview Coach](https://github.com/powaromkar691-del/interview-coach)
 
 **Practice with a little more confidence.**
 
@@ -68,7 +68,7 @@ An AI-assisted interview preparation platform with mock interviews, resume analy
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [NetworkOS](https://github.com/powaromkar691-del/network_os)
+### [NetworkOS](https://github.com/powaromkar691-del/network_os)
 
 **Your professional network, made insightful.**
 
@@ -79,7 +79,7 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 </td>
 <td width="50%" valign="top">
 
-### 🏡 More experiments
+### More experiments
 
 - [CivicEase](https://github.com/powaromkar691-del/civicease-public-service-portal) — public-service portal.
 - [Admin Panel Layout](https://github.com/powaromkar691-del/Admin-Panel-Layout) — dashboard UI layout.
@@ -88,7 +88,7 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 </tr>
 </table>
 
-## 🧰 My toolkit
+## My toolkit
 
 <div align="center">
 
@@ -104,7 +104,7 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 
 </div>
 
-## 📊 The GitHub corner
+## GitHub statistics
 
 <div align="center">
 
@@ -125,7 +125,7 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 
 </div>
 
-## 🐍 Contribution activity
+## Contribution activity
 
 <div align="center">
 
@@ -133,12 +133,12 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 
 </div>
 
-## 🎓 The IRL part
+## Education
 
 **B.Tech — Computer Science & Business Systems**  
 TKIET · 2025–2029 · Kolhapur, Maharashtra, India
 
-## 🤝 Let's build something
+## Let's build something
 
 Got an interesting idea, a cool project or a problem worth solving? I'm always up for a good conversation.
 
@@ -153,6 +153,6 @@ Got an interesting idea, a cool project or a problem worth solving? I'm always u
 
 <br/><br/>
 
-<sub>Made with curiosity, caffeine and way too many open tabs. ☕</sub>
+<sub>Made with curiosity, caffeine and way too many open tabs.</sub>
 
 </div>

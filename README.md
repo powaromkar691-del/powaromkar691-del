@@ -63,6 +63,8 @@ An AI-assisted interview preparation platform with mock interviews, resume analy
 
 <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>MongoDB</code>
 
+**[Live demo ↗](https://interview-coach-frontend-jz9i.onrender.com/)**
+
 </td>
 </tr>
 <tr>

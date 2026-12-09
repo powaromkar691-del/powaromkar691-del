@@ -79,14 +79,21 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 </td>
 <td width="50%" valign="top">
 
-### More experiments
+### [CampusCare](https://github.com/powaromkar691-del/CampusCare)
 
-- [CivicEase](https://github.com/powaromkar691-del/civicease-public-service-portal) — public-service portal.
-- [Admin Panel Layout](https://github.com/powaromkar691-del/Admin-Panel-Layout) — dashboard UI layout.
+**A better way to raise campus concerns.**
+
+A campus complaint management portal concept for TKIET, with complaint submission and tracking, role-oriented dashboards, analytics, and a responsive interface.
+
+<code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Recharts</code>
+
+**[Live demo ↗](https://melodic-daffodil-4a866d.netlify.app/)**
 
 </td>
 </tr>
 </table>
+
+**More experiments:** [CivicEase](https://github.com/powaromkar691-del/civicease-public-service-portal) — public-service portal · [Admin Panel Layout](https://github.com/powaromkar691-del/Admin-Panel-Layout) — dashboard UI layout.
 
 ## My toolkit
 

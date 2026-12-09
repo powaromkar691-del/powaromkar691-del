@@ -119,22 +119,13 @@ A campus complaint management portal concept for TKIET, with complaint submissio
 
 <div align="center">
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&rank_icon=github&include_all_commits=true&hide_border=false&border_color=334155&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=F8FAFC&cache_seconds=86400" alt="GitHub stats — refreshed daily" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=false&border_color=334155&bg_color=0B1220&title_color=22D3EE&text_color=F8FAFC&langs_count=8&cache_seconds=86400" alt="Most used programming languages — refreshed daily" />
-</a>
+<img src="./assets/live-github-stats.svg" width="100%" alt="Live GitHub profile statistics — refreshed every five minutes" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=powaromkar691-del&hide_border=false&border=334155&background=0B1220&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideLabels=7DD3FC&sideNums=FFFFFF&dates=B0BEC5" alt="GitHub contribution streak" />
 
-<br/>
-
-<img src="https://github-profile-3d-contrib.vercel.app/api?username=powaromkar691-del" width="100%" alt="3D contribution profile" />
-
-<sub>Stats use public GitHub activity. Summary and language cards are configured to refresh their cache every 24 hours.</sub>
+<sub>Live stats refresh automatically every five minutes using GitHub Actions and the public GitHub API. GitHub may take time to register new contributions.</sub>
 
 </div>
 

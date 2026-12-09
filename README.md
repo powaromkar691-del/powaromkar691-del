@@ -119,13 +119,8 @@ A campus complaint management portal concept for TKIET, with complaint submissio
 
 <div align="center">
 
-<img src="./assets/live-github-stats.svg" width="100%" alt="Live GitHub profile statistics — refreshed every five minutes" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=powaromkar691-del&hide_border=false&border=334155&background=0B1220&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideLabels=7DD3FC&sideNums=FFFFFF&dates=B0BEC5" alt="GitHub contribution streak" />
 
-<sub>Live stats refresh automatically every five minutes using GitHub Actions and the public GitHub API. GitHub may take time to register new contributions.</sub>
 
 </div>
 

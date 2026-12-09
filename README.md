@@ -31,7 +31,7 @@
 
 > **Building, breaking, learning, repeating.**
 
-I'm a Computer Science & Business Systems student at **TKIET (2025–2029)**, based in Kolhapur, India. I like turning ambitious ideas into useful products and exploring the space where **AI, software, data and real-world systems** meet.
+I'm a curious developer who enjoys turning ambitious ideas into useful products and exploring the space where **AI, software, data and real-world systems** meet. I learn by building, experimenting and understanding how things work beneath the surface.
 
 - Building full-stack products and applied AI/ML projects.
 - Interested in intelligent systems, optimization and cybersecurity.
@@ -133,10 +133,12 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 
 </div>
 
-## Education
+## How I approach building
 
-**B.Tech — Computer Science & Business Systems**  
-TKIET · 2025–2029 · Kolhapur, Maharashtra, India
+- **Start with the problem:** Understand who needs the solution and why it matters.
+- **Think in systems:** Look beyond individual features to architecture, performance, security and reliability.
+- **Learn by doing:** Build, test, take feedback, improve and document what I learn.
+- **Focus on usefulness:** Aim to create software that solves real problems, not just demos that look impressive.
 
 ## Let's build something
 

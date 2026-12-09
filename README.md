@@ -76,6 +76,8 @@ A privacy-first dashboard that analyses LinkedIn data exports in the browser and
 
 <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
 
+**[Live demo ↗](https://super-sawine-41cad4.netlify.app/)**
+
 </td>
 <td width="50%" valign="top">
 

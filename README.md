@@ -44,6 +44,19 @@ I'm a curious developer who enjoys turning ambitious ideas into useful products 
 <tr>
 <td width="50%" valign="top">
 
+### [OMKARVERSE: RAIGAD](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)
+
+**Explore Raigad Fort through an interactive 3D world.**
+
+A digital heritage experience focused on Raigad Fort, Maharashtra. Explore a real-time 3D environment, discover thirteen historic landmarks, and learn through an in-experience heritage guide. Built to bring together interactive storytelling, environmental animation and performance-conscious 3D engineering.
+
+<code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>React Three Fiber</code> <code>Rapier</code>
+
+**[Live experience ↗](https://omkarverse-sahyadri.onrender.com/)** · **[Source code ↗](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)**
+
+</td>
+<td width="50%" valign="top">
+
 ### [EnergyOpt](https://github.com/powaromkar691-del/EnergyOpt)
 
 **Make energy usage smarter.**
@@ -110,7 +123,7 @@ A campus complaint management portal concept for TKIET, with complaint submissio
 <div align="center">
 
 <code>Python</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>C++</code>  
-<code>React</code> · <code>FastAPI</code> · <code>Vite</code> · <code>Tailwind CSS</code>  
+<code>React</code> · <code>Next.js</code> · <code>Three.js</code> · <code>React Three Fiber</code> · <code>FastAPI</code> · <code>Vite</code> · <code>Tailwind CSS</code>  
 <code>MongoDB</code> · <code>pandas</code> · <code>NumPy</code> · <code>LightGBM</code> · <code>PuLP</code>
 
 </div>

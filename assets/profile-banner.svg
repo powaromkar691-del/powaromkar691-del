@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Omkar Powar — Developer Profile</title>
-  <desc id="desc">A premium dark navy technology banner with luminous cyan and violet accents, bold Omkar Powar typography, and an abstract orbital glass-like 3D sphere.</desc>
+  <desc id="desc">A premium dark navy technology banner with luminous cyan and violet accents, bold Omkar Powar typography, an abstract orbital 3D sphere, and subtle startup-growth motifs.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -48,14 +48,14 @@
 
     <!-- Left-side identity -->
     <rect x="72" y="57" width="4" height="28" rx="2" fill="#22d3ee"/>
-    <text x="91" y="76" fill="#8be9f5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">DEVELOPER • BUILDER • PROBLEM SOLVER</text>
+    <text x="91" y="76" fill="#8be9f5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">FOUNDER-MINDED • PRODUCT BUILDER • DEVELOPER</text>
 
     <text x="72" y="158" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="1.5">OMKAR</text>
     <text x="75" y="207" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="500" letter-spacing="10">POWAR</text>
 
     <path d="M75 231H360" stroke="url(#orb)" stroke-width="2" stroke-linecap="round"/>
     <circle cx="365" cy="231" r="3" fill="#67e8f9" filter="url(#glow)"/>
-    <text x="75" y="260" fill="#a5b4c8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.1">AI  /  FULL-STACK  /  SYSTEMS</text>
+    <text x="75" y="260" fill="#a5b4c8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.1">AI  /  FULL-STACK  /  ENTREPRENEURSHIP</text>
 
     <!-- Fine circuit traces -->
     <g fill="none" stroke="#67e8f9" stroke-opacity=".3" stroke-width="1.2">
@@ -87,6 +87,15 @@
     <circle cx="1085" cy="185" r="2" fill="#e0f2fe"/>
     <circle cx="817" cy="87" r="2.5" fill="#67e8f9"/>
 
+    <!-- Subtle startup-growth signal: momentum, milestones and upward trajectory -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M790 225 C835 210 865 220 895 194 S956 164 1008 126" stroke="#67e8f9" stroke-width="2" stroke-opacity=".42" stroke-dasharray="4 7"/>
+      <path d="M997 126L1008 126L1007 137" stroke="#67e8f9" stroke-width="2" stroke-opacity=".72"/>
+      <circle cx="835" cy="211" r="4" fill="#0b1830" stroke="#67e8f9" stroke-width="1.5" stroke-opacity=".7"/>
+      <circle cx="895" cy="194" r="4" fill="#0b1830" stroke="#67e8f9" stroke-width="1.5" stroke-opacity=".7"/>
+      <circle cx="1008" cy="126" r="4" fill="#67e8f9" stroke="#dffaff" stroke-width="1" stroke-opacity=".9"/>
+    </g>
+
     <!-- Small stars -->
     <g fill="#dbeafe">
       <circle cx="760" cy="48" r="1.5" opacity=".8"/>
@@ -96,6 +105,6 @@
       <circle cx="1040" cy="270" r="1.2" opacity=".7"/>
     </g>
 
-    <text x="1125" y="276" text-anchor="end" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">IDEAS INTO SYSTEMS</text>
+    <text x="1125" y="276" text-anchor="end" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">BUILD  •  LAUNCH  •  SCALE</text>
   </g>
 </svg>

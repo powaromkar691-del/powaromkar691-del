@@ -1,74 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
-  <title id="title">Terminal-style rotating engineering quotes</title>
-  <desc id="desc">A dark hacker terminal where four engineering and entrepreneurial quotes type onto the screen in glowing cyan, blue and violet dimensional text.</desc>
+  <title id="title">Terminal-style rotating quotes from Greek philosophers</title>
+  <desc id="desc">A dark terminal displays selected translated quotations from Socrates, Heraclitus and Plato, with glowing cyan typography and a blinking cursor.</desc>
   <defs>
     <linearGradient id="quoteFace" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ecfeff"/>
-      <stop offset=".42" stop-color="#67e8f9"/>
-      <stop offset=".76" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#c4b5fd"/>
+      <stop offset="0" stop-color="#ecfeff"/><stop offset=".48" stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/>
     </linearGradient>
-    <filter id="quoteGlow" x="-25%" y="-60%" width="150%" height="220%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <clipPath id="type1"><rect x="48" y="88" width="0" height="48"><animate attributeName="width" values="0;780;780;0" keyTimes="0;.18;.82;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="type2"><rect x="48" y="88" width="0" height="48"><animate attributeName="width" values="0;850;850;0" keyTimes="0;.18;.82;1" dur="6s" begin="6s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="type3"><rect x="48" y="88" width="0" height="48"><animate attributeName="width" values="0;850;850;0" keyTimes="0;.18;.82;1" dur="6s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="type4"><rect x="48" y="88" width="0" height="48"><animate attributeName="width" values="0;700;700;0" keyTimes="0;.18;.82;1" dur="6s" begin="18s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
-
-  <rect x="14" y="12" width="1072" height="166" rx="14" fill="#07111f" fill-opacity=".96" stroke="#1e3a5f" stroke-width="1.4"/>
-  <path d="M14 49H1086" stroke="#1e3a5f" stroke-width="1"/>
-  <circle cx="38" cy="31" r="5" fill="#fb7185"/>
-  <circle cx="57" cy="31" r="5" fill="#fbbf24"/>
-  <circle cx="76" cy="31" r="5" fill="#34d399"/>
-  <text x="550" y="35" fill="#64748b" font-family="monospace" font-size="11" letter-spacing="2" text-anchor="middle">OMKAR — BUILDER'S TERMINAL</text>
-
+  <rect x="14" y="12" width="1072" height="166" rx="14" fill="#07111f" fill-opacity=".98" stroke="#1e3a5f" stroke-width="1.4"/>
+  <path d="M14 49H1086" stroke="#1e3a5f"/>
+  <circle cx="38" cy="31" r="5" fill="#fb7185"/><circle cx="57" cy="31" r="5" fill="#fbbf24"/><circle cx="76" cy="31" r="5" fill="#34d399"/>
+  <text x="550" y="35" fill="#64748b" font-family="monospace" font-size="11" letter-spacing="2" text-anchor="middle">PHILOSOPHY.exe — ANCIENT WISDOM / MODERN BUILDER</text>
   <text x="48" y="78" fill="#34d399" font-family="monospace" font-size="16" font-weight="700">omkar@builder</text>
   <text x="190" y="78" fill="#94a3b8" font-family="monospace" font-size="16">:~$</text>
-  <text x="229" y="78" fill="#e2e8f0" font-family="monospace" font-size="16">./mindset.sh --quote</text>
-  <circle cx="445" cy="72" r="3" fill="#34d399">
-    <animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Quote 1 -->
-  <g opacity="1">
-    <g clip-path="url(#type1)">
-      <text x="54" y="127" fill="#172554" font-family="monospace" font-size="29" font-weight="900" letter-spacing=".3">CURIOSITY IS MY COMPASS.</text>
-      <text x="51" y="124" fill="url(#quoteFace)" stroke="#a5f3fc" stroke-width=".65" font-family="monospace" font-size="29" font-weight="900" letter-spacing=".3" filter="url(#quoteGlow)">CURIOSITY IS MY COMPASS.</text>
-    </g>
-    <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;.20;.24;.99;1" dur="24s" repeatCount="indefinite"/>
+  <text x="229" y="78" fill="#e2e8f0" font-family="monospace" font-size="16">./wisdom.sh --greek-philosophers</text>
+  <circle cx="510" cy="72" r="3" fill="#34d399"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/></circle>
+  <g font-family="monospace" font-weight="800" fill="url(#quoteFace)" filter="url(#glow)">
+    <text x="51" y="119" font-size="27" opacity="0">“THE UNEXAMINED LIFE IS NOT WORTH LIVING.”<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
+    <text x="51" y="119" font-size="27" opacity="0">“NO MAN EVER STEPS IN THE SAME RIVER TWICE.”<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
+    <text x="51" y="119" font-size="27" opacity="0">“THE BEGINNING IS THE MOST IMPORTANT PART OF THE WORK.”<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
   </g>
-
-  <!-- Quote 2 -->
-  <g opacity="0">
-    <g clip-path="url(#type2)">
-      <text x="54" y="127" fill="#172554" font-family="monospace" font-size="27" font-weight="900" letter-spacing="0">UNDERSTAND THE SYSTEM. BUILD THE SOLUTION.</text>
-      <text x="51" y="124" fill="url(#quoteFace)" stroke="#a5f3fc" stroke-width=".65" font-family="monospace" font-size="27" font-weight="900" letter-spacing="0" filter="url(#quoteGlow)">UNDERSTAND THE SYSTEM. BUILD THE SOLUTION.</text>
-    </g>
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.20;.24;.45;.49;1" dur="24s" repeatCount="indefinite"/>
-  </g>
-
-  <!-- Quote 3 -->
-  <g opacity="0">
-    <g clip-path="url(#type3)">
-      <text x="54" y="127" fill="#172554" font-family="monospace" font-size="29" font-weight="900">I CHASE PROBLEMS WORTH SOLVING.</text>
-      <text x="51" y="124" fill="url(#quoteFace)" stroke="#a5f3fc" stroke-width=".65" font-family="monospace" font-size="29" font-weight="900" filter="url(#quoteGlow)">I CHASE PROBLEMS WORTH SOLVING.</text>
-    </g>
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.45;.49;.70;.74;1" dur="24s" repeatCount="indefinite"/>
-  </g>
-
-  <!-- Quote 4 -->
-  <g opacity="0">
-    <g clip-path="url(#type4)">
-      <text x="54" y="127" fill="#172554" font-family="monospace" font-size="29" font-weight="900">LEARN DEEPLY. BUILD BOLDLY.</text>
-      <text x="51" y="124" fill="url(#quoteFace)" stroke="#a5f3fc" stroke-width=".65" font-family="monospace" font-size="29" font-weight="900" filter="url(#quoteGlow)">LEARN DEEPLY. BUILD BOLDLY.</text>
-    </g>
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.70;.74;.95;.99;1" dur="24s" repeatCount="indefinite"/>
-  </g>
-
-  <path d="M48 145H1050" stroke="#1e3a5f" stroke-width="1"/>
-  <text x="50" y="166" fill="#8ba3bd" font-family="monospace" font-size="11" letter-spacing="1.3">QUESTION EVERYTHING  //  KEEP BUILDING  //  STAY GROUNDED</text>
-  <text x="1050" y="166" fill="#34d399" font-family="monospace" font-size="11" text-anchor="end">[ PROCESS RUNNING ]</text>
+  <text x="51" y="145" fill="#8ba3bd" font-family="monospace" font-size="12" opacity="0">— SOCRATES · PLATO, APOLOGY 38a<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
+  <text x="51" y="145" fill="#8ba3bd" font-family="monospace" font-size="12" opacity="0">— HERACLITUS · FRAGMENT B12 (COMMON TRANSLATION)<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
+  <text x="51" y="145" fill="#8ba3bd" font-family="monospace" font-size="12" opacity="0">— PLATO · REPUBLIC, BOOK II (COMMON TRANSLATION)<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
+  <path d="M48 155H1050" stroke="#1e3a5f"/>
+  <text x="50" y="170" fill="#8ba3bd" font-family="monospace" font-size="11" letter-spacing="1">THINK DEEPLY  //  QUESTION OFTEN  //  BUILD WITH PURPOSE</text>
+  <text x="1050" y="170" fill="#34d399" font-family="monospace" font-size="11" text-anchor="end">[ WISDOM LOADED ]</text>
 </svg>

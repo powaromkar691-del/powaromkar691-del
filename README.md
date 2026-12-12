@@ -1,172 +1,178 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar profile banner" />
-</div>
 
-<div align="center">
-  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated 3D Omkar Powar wordmark" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — developer profile banner" />
+
+  <h1>Hi, I'm Omkar Powar 👋</h1>
+  <h3>Developer · AI & Full-Stack Projects · Systems Thinking</h3>
+
   <p>
-    <a href="#-a-little-about-me">ABOUT</a> ·
-    <a href="#-things-ive-been-building">PROJECTS</a> ·
-    <a href="#-my-toolkit">STACK</a> ·
-    <a href="#-the-github-corner">GITHUB STATS</a> ·
-    <a href="https://www.linkedin.com/in/omkarpowar1/">CONNECT</a>
+    <a href="https://www.linkedin.com/in/omkarpowar1/">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    </a>
+    <a href="https://github.com/powaromkar691-del?tab=repositories">
+      <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+    </a>
   </p>
+
+  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated engineering mindset statements" />
+
+  <p>
+    <a href="#about">About</a> ·
+    <a href="#featured-projects">Projects</a> ·
+    <a href="#technology-stack">Tech stack</a> ·
+    <a href="#github-activity">GitHub activity</a> ·
+    <a href="#connect">Connect</a>
+  </p>
+
 </div>
 
-<details>
-  <summary><b>Quick profile menu — tap to explore</b></summary>
-  <br/>
-  <a href="https://github.com/powaromkar691-del?tab=repositories">Browse all repositories</a><br/>
-  <a href="https://github.com/powaromkar691-del?tab=stars">Explore starred projects</a><br/>
-  <a href="https://www.linkedin.com/in/omkarpowar1/">Connect on LinkedIn</a><br/>
-  <br/><br/>
-  <sub>Tip: Open any project card below to explore its repository.</sub>
-</details>
+---
 
+## About
 
-  
-
-
-## A little about me
-
-> **Building, breaking, learning, repeating.**
-
-I'm a curious developer who enjoys turning ambitious ideas into useful products and exploring the space where **AI, software, data and real-world systems** meet. I learn by building, experimenting and understanding how things work beneath the surface.
+I enjoy turning ideas into useful software and exploring how **AI, software engineering, data and real-world systems** fit together. I learn by building, experimenting and understanding how things work beneath the surface.
 
 - Building full-stack products and applied AI/ML projects.
 - Interested in intelligent systems, optimization and cybersecurity.
-- Currently leveling up in C++, computer networks, IoT and embedded systems.
-- Open to collaborating with people who enjoy building meaningful things.
+- Currently strengthening my foundations in C++, computer networks, IoT and embedded systems.
+- Open to collaborating on practical products and interesting engineering problems.
 
-## Things I've been building
+> **My approach:** understand the problem, think in systems, build deliberately, and keep improving.
+
+---
+
+## Featured projects
+
+A selection of projects I'm building and exploring. Open a repository to see the implementation and technical details.
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### [OMKARVERSE: RAIGAD](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)
-
-**Explore Raigad Fort through an interactive 3D world.**
-
-A digital heritage experience focused on Raigad Fort, Maharashtra. Explore a real-time 3D environment, discover thirteen historic landmarks, and learn through an in-experience heritage guide. Built to bring together interactive storytelling, environmental animation and performance-conscious 3D engineering.
-
-<code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>React Three Fiber</code> <code>Rapier</code>
-
-**[Live experience ↗](https://omkarverse-sahyadri.onrender.com/)** · **[Source code ↗](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)**
-
-</td>
-<td width="50%" valign="top">
-
-### [EnergyOpt](https://github.com/powaromkar691-del/EnergyOpt)
-
-**Make energy usage smarter.**
-
-Forecasts electricity demand and uses mathematical optimization to recommend cost-aware load shifting.
-
-<code>Python</code> <code>FastAPI</code> <code>LightGBM</code> <code>PuLP</code>
-
-</td>
-<td width="50%" valign="top">
-
-### [Interview Coach](https://github.com/powaromkar691-del/interview-coach)
-
-**Turn interview practice into steady progress.**
-
-A preparation workspace for students and early-career candidates. Practice mock interviews, review feedback and reports, analyse your resume, work through technical questions, and follow a personalized learning roadmap.
-
-<code>React</code> <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>MongoDB</code> <code>Gemini</code>
-
-**[Live demo ↗](https://interview-coach-frontend-jz9i.onrender.com/)**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [NetworkOS](https://github.com/powaromkar691-del/network_os)
-
-**Your professional network, made insightful.**
-
-A privacy-first dashboard that analyses LinkedIn data exports in the browser and surfaces useful relationship insights.
-
-<code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
-
-**[Live demo ↗](https://super-sawine-41cad4.netlify.app/)**
-
-</td>
-<td width="50%" valign="top">
-
-### [CampusCare](https://github.com/powaromkar691-del/CampusCare)
-
-**A better way to raise campus concerns.**
-
-A campus complaint management portal concept for TKIET, with complaint submission and tracking, role-oriented dashboards, analytics, and a responsive interface.
-
-<code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Recharts</code>
-
-**[Live demo ↗](https://melodic-daffodil-4a866d.netlify.app/)**
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/Omkarverse-Sahyadri">🏰 OMKARVERSE: RAIGAD</a></h3>
+      <p><strong>An interactive 3D journey through Raigad Fort.</strong></p>
+      <p>A digital heritage experience focused on Raigad Fort, Maharashtra. Explore a real-time 3D environment, discover thirteen historic landmarks, and learn through an in-experience heritage guide.</p>
+      <p><sub>Next.js · React · TypeScript · Three.js · React Three Fiber · Rapier</sub></p>
+      <p><a href="https://omkarverse-sahyadri.onrender.com/">Live experience ↗</a> · <a href="https://github.com/powaromkar691-del/Omkarverse-Sahyadri">Source code ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/EnergyOpt">⚡ EnergyOpt</a></h3>
+      <p><strong>Smarter electricity demand planning.</strong></p>
+      <p>Forecasts electricity demand and applies mathematical optimization to recommend cost-aware load shifting.</p>
+      <p><sub>Python · FastAPI · LightGBM · PuLP</sub></p>
+      <p><a href="https://github.com/powaromkar691-del/EnergyOpt">Explore repository ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/interview-coach">🎯 Interview Coach</a></h3>
+      <p><strong>A workspace for structured interview preparation.</strong></p>
+      <p>Practice mock interviews, review feedback and reports, analyse a resume, work through technical questions, and follow a learning roadmap.</p>
+      <p><sub>React · TypeScript · Python · FastAPI · MongoDB · Gemini</sub></p>
+      <p><a href="https://interview-coach-frontend-jz9i.onrender.com/">Live demo ↗</a> · <a href="https://github.com/powaromkar691-del/interview-coach">Source code ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/network_os">🌐 NetworkOS</a></h3>
+      <p><strong>Privacy-first professional network insights.</strong></p>
+      <p>A browser-based dashboard that analyses LinkedIn data exports and surfaces useful relationship insights.</p>
+      <p><sub>React · Vite · Tailwind CSS</sub></p>
+      <p><a href="https://super-sawine-41cad4.netlify.app/">Live demo ↗</a> · <a href="https://github.com/powaromkar691-del/network_os">Source code ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/CampusCare">🏫 CampusCare</a></h3>
+      <p><strong>A campus complaint management portal concept.</strong></p>
+      <p>Designed around complaint submission and tracking, role-oriented dashboards, analytics and a responsive interface for the TKIET campus context.</p>
+      <p><sub>React · TypeScript · Vite · Tailwind CSS · Recharts</sub></p>
+      <p><a href="https://melodic-daffodil-4a866d.netlify.app/">Live demo ↗</a> · <a href="https://github.com/powaromkar691-del/CampusCare">Source code ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/powaromkar691-del/civicease-public-service-portal">🏛️ CivicEase</a></h3>
+      <p><strong>A public-service portal project.</strong></p>
+      <p>An exploration of digital experiences for accessing public services.</p>
+      <p><sub>See repository for implementation and technology details.</sub></p>
+      <p><a href="https://github.com/powaromkar691-del/civicease-public-service-portal">Explore repository ↗</a></p>
+    </td>
+  </tr>
 </table>
 
-**More experiments:** [CivicEase](https://github.com/powaromkar691-del/civicease-public-service-portal) — public-service portal · [Admin Panel Layout](https://github.com/powaromkar691-del/Admin-Panel-Layout) — dashboard UI layout.
+<p align="center">
+  <a href="https://github.com/powaromkar691-del?tab=repositories"><strong>Explore all repositories →</strong></a>
+</p>
 
-## My toolkit
+---
+
+## Technology stack
+
+Tools and technologies I use across my projects and learning.
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts" alt="Python, C++, JavaScript and TypeScript" />
+</p>
+
+### Frontend and 3D
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind,threejs" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS and Three.js" />
+</p>
+
+### Backend, data and developer tools
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,mongodb,git,github,vscode" alt="FastAPI, MongoDB, Git, GitHub and VS Code" />
+</p>
+
+### AI, data science and optimization
+<p>
+  <code>Gemini</code> · <code>LightGBM</code> · <code>pandas</code> · <code>NumPy</code> · <code>PuLP</code>
+
+</p>
+
+---
+
+## GitHub activity
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,vite,html,css,tailwind,fastapi,mongodb,git,github,vscode&perline=7" alt="Technologies and tools" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used programming languages" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=powaromkar691-del&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
+### Contribution graph
+
 <div align="center">
-
-<code>Python</code> · <code>JavaScript</code> · <code>TypeScript</code> · <code>C++</code>  
-<code>React</code> · <code>Next.js</code> · <code>Three.js</code> · <code>React Three Fiber</code> · <code>FastAPI</code> · <code>Vite</code> · <code>Tailwind CSS</code>  
-<code>MongoDB</code> · <code>pandas</code> · <code>NumPy</code> · <code>LightGBM</code> · <code>PuLP</code>
-
+  <img src="https://raw.githubusercontent.com/powaromkar691-del/powaromkar691-del/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
 </div>
 
-## GitHub statistics
+---
 
-<div align="center">
+## How I build
 
-<img src="https://streak-stats.demolab.com?user=powaromkar691-del&hide_border=false&border=334155&background=0B1220&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideLabels=7DD3FC&sideNums=FFFFFF&dates=B0BEC5" alt="GitHub contribution streak" />
+- **Start with the problem** — understand the people, context and constraints.
+- **Think in systems** — consider architecture, performance, security and reliability.
+- **Learn by building** — prototype, test, take feedback and iterate.
+- **Value usefulness** — focus on solving real problems, not just making demos look impressive.
 
+---
 
-</div>
+## Connect
 
-## Contribution activity
+<div align="center" id="connect">
 
-<div align="center">
+  <p>Have an interesting idea, a technical challenge or a project to build? Let's connect.</p>
 
-<img src="https://raw.githubusercontent.com/powaromkar691-del/powaromkar691-del/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+  <a href="https://www.linkedin.com/in/omkarpowar1/">
+    <img src="https://img.shields.io/badge/LinkedIn-Omkar%20Powar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Omkar Powar on LinkedIn" />
+  </a>
+  <a href="https://github.com/powaromkar691-del">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Omkar Powar on GitHub" />
+  </a>
 
-</div>
-
-## How I approach building
-
-- **Start with the problem:** Understand who needs the solution and why it matters.
-- **Think in systems:** Look beyond individual features to architecture, performance, security and reliability.
-- **Learn by doing:** Build, test, take feedback, improve and document what I learn.
-- **Focus on usefulness:** Aim to create software that solves real problems, not just demos that look impressive.
-
-## Let's build something
-
-Got an interesting idea, a cool project or a problem worth solving? I'm always up for a good conversation.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/omkarpowar1/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/powaromkar691-del">
-  <img src="https://img.shields.io/badge/GitHub-Find_my_work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br/><br/>
-
-<sub>Made with curiosity, caffeine and way too many open tabs.</sub>
+  <br/><br/>
+  <sub>Built with curiosity and a continuous-improvement mindset.</sub>
 
 </div>

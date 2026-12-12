@@ -68,7 +68,7 @@
   <g opacity="0">
     <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">FORTUNE FAVORS THE BOLD.</text>
     <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">LATIN PROVERB</text>
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.9000;0.9060;0.9940;1.0000;1.0000" dur="60s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.9000;0.9060;0.9940;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   </g>
   <path d="M48 153H1050" stroke="#1e3a5f"/>

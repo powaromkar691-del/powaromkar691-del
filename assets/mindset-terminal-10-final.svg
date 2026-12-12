@@ -2,14 +2,8 @@
   <title id="title">Ten rotating quotes on discipline, resilience and self-mastery</title>
   <desc id="desc">A dark developer terminal cycles through ten concise quotes about mental strength, discipline, ambition and action. Each quote and its attribution appear together without overlapping.</desc>
   <defs>
-    <linearGradient id="quoteFace" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff3cf"/>
-      <stop offset=".42" stop-color="#f6c76b"/>
-      <stop offset=".76" stop-color="#ffe6a6"/>
-      <stop offset="1" stop-color="#d9eee7"/>
-    </linearGradient>
-    <filter id="softGlow" x="-10%" y="-35%" width="120%" height="170%">
-      <feGaussianBlur stdDeviation="1.1" result="blur"/>
+    <filter id="terminalGlow" x="-5%" y="-25%" width="110%" height="150%">
+      <feGaussianBlur stdDeviation=".45" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
@@ -25,55 +19,55 @@
   <circle cx="472" cy="72" r="3" fill="#34d399">
     <animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/>
   </circle>
-  <g filter="url(#softGlow)">
+  <g filter="url(#terminalGlow)">
   <g opacity="1">
-    <text x="51" y="119" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">YOU HAVE POWER OVER YOUR MIND — NOT OUTSIDE EVENTS.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">MARCUS AURELIUS · MEDITATIONS 12.36</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">YOU HAVE POWER OVER YOUR MIND — NOT OUTSIDE EVENTS.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">MARCUS AURELIUS · MEDITATIONS 12.36</text>
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0.0000;0.0940;0.1000;0.9940;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="21" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">WASTE NO MORE TIME ARGUING WHAT A GOOD MAN SHOULD BE. BE ONE.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">MARCUS AURELIUS · MEDITATIONS 10.16</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">WASTE NO MORE TIME ARGUING WHAT A GOOD MAN SHOULD BE. BE ONE.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">MARCUS AURELIUS · MEDITATIONS 10.16</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1000;0.1060;0.1940;0.2000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">WE SUFFER MORE OFTEN IN IMAGINATION THAN IN REALITY.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">SENECA · LETTERS 13.4</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">WE SUFFER MORE OFTEN IN IMAGINATION THAN IN REALITY.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">SENECA · LETTERS 13.4</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2000;0.2060;0.2940;0.3000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">SOME THINGS ARE UP TO US, AND SOME ARE NOT.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">EPICTETUS · ENCHIRIDION 1</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">SOME THINGS ARE UP TO US, AND SOME ARE NOT.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">EPICTETUS · ENCHIRIDION 1</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3000;0.3060;0.3940;0.4000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">FIRST SAY WHAT YOU WOULD BE; THEN DO WHAT YOU HAVE TO DO.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">EPICTETUS · DISCOURSES 3.23.1</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">FIRST SAY WHAT YOU WOULD BE; THEN DO WHAT YOU HAVE TO DO.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">EPICTETUS · DISCOURSES 3.23.1</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.4000;0.4060;0.4940;0.5000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">THE BEGINNING IS THE MOST IMPORTANT PART OF THE WORK.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">PLATO · REPUBLIC 2.377a</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">THE BEGINNING IS THE MOST IMPORTANT PART OF THE WORK.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">PLATO · REPUBLIC 2.377a</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5000;0.5060;0.5940;0.6000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">THE UNEXAMINED LIFE IS NOT WORTH LIVING.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">SOCRATES · PLATO, APOLOGY 38a</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">THE UNEXAMINED LIFE IS NOT WORTH LIVING.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">SOCRATES · PLATO, APOLOGY 38a</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.6000;0.6060;0.6940;0.7000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">IF A MAN HAS A WHY TO LIVE, HE CAN BEAR ALMOST ANY HOW.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">NIETZSCHE · TWILIGHT OF THE IDOLS, MAXIMS 12</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">IF A MAN HAS A WHY TO LIVE, HE CAN BEAR ALMOST ANY HOW.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">NIETZSCHE · TWILIGHT OF THE IDOLS, MAXIMS 12</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.7000;0.7060;0.7940;0.8000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">FALL SEVEN TIMES, STAND UP EIGHT.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">JAPANESE PROVERB</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">FALL SEVEN TIMES, STAND UP EIGHT.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">JAPANESE PROVERB</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.8000;0.8060;0.8940;0.9000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   <g opacity="0">
-    <text x="51" y="119" font-size="24" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing=".15" fill="url(#quoteFace)">FORTUNE FAVORS THE BOLD.</text>
-    <text x="51" y="142" font-size="12" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".5" fill="#b9c9c5">LATIN PROVERB</text>
+    <text x="51" y="119" font-size="16" font-family="Consolas, 'Courier New', monospace" font-weight="500" letter-spacing="0" fill="#b7f7c2">FORTUNE FAVORS THE BOLD.</text>
+    <text x="51" y="142" font-size="10" font-family="Consolas, 'Courier New', monospace" font-weight="400" letter-spacing=".35" fill="#7f9b8d">LATIN PROVERB</text>
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.9000;0.9060;0.9940;1.0000;1.0000" dur="60s" repeatCount="indefinite"/>
   </g>
   </g>

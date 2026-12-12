@@ -2,8 +2,7 @@
 
   <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — developer profile banner" />
 
-  <h1>Hi, I'm Omkar Powar 👋</h1>
-  <h3>Developer · AI & Full-Stack Projects · Systems Thinking</h3>
+  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated terminal introduction: Omkar Powar, product builder, AI and full-stack developer" />
 
   <p>
     <a href="https://www.linkedin.com/in/omkarpowar1/">
@@ -14,7 +13,6 @@
     </a>
   </p>
 
-  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated engineering mindset statements" />
 
   <p>
     <a href="#about">About</a> ·

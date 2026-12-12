@@ -2,7 +2,7 @@
 
   <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — developer profile banner" />
 
-  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated terminal introduction: Omkar Powar, product builder, AI and full-stack developer" />
+  <img src="./assets/3d-wordmark.svg" width="100%" alt="Animated dimensional quotes about curiosity, systems thinking and building" />
 
   <p>
     <a href="https://www.linkedin.com/in/omkarpowar1/">

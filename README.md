@@ -2,7 +2,7 @@
 
   <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — developer profile banner" />
 
-  <img src="./assets/mindset-terminal-10-final.svg?v=20261212-terminal-backspace" width="100%" alt="Animated terminal with ten quotes on discipline and mental strength" />
+  <img src="./assets/mindset-terminal-10-final.svg?v=20261212-terminal-fixed" width="100%" alt="Animated terminal with ten quotes on discipline and mental strength" />
 
   <p>
     <a href="https://www.linkedin.com/in/omkarpowar1/">

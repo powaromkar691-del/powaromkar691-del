@@ -2,7 +2,7 @@
 
   <img src="./assets/profile-banner.svg" width="100%" alt="Omkar Powar — developer profile banner" />
 
-  <img src="./assets/philosophy-terminal-gold.svg?v=20261212-2" width="100%" alt="Animated dimensional quotes about curiosity, systems thinking and building" />
+  <img src="./assets/mindset-terminal-10.svg?v=20261212-mindset10" width="100%" alt="Animated terminal with ten quotes on discipline and mental strength" />
 
   <p>
     <a href="https://www.linkedin.com/in/omkarpowar1/">

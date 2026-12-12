@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
-  <title id="title">Terminal-style rotating quotes from Greek philosophers</title>
-  <desc id="desc">A dark terminal displays selected translated quotations from Socrates, Heraclitus and Plato, with glowing cyan typography and a blinking cursor.</desc>
+  <title id="title">Terminal-style rotating quotes on discipline and mental strength</title>
+  <desc id="desc">A dark terminal displays selected Stoic quotations on mental discipline, resilience and action.</desc>
   <defs>
     <linearGradient id="quoteFace" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#fff3cf"/><stop offset=".42" stop-color="#f6c76b"/><stop offset=".76" stop-color="#ffe6a6"/><stop offset="1" stop-color="#d9eee7"/>
@@ -15,17 +15,17 @@
   <text x="550" y="35" fill="#64748b" font-family="monospace" font-size="11" letter-spacing="2" text-anchor="middle">PHILOSOPHY.exe — ANCIENT WISDOM / MODERN BUILDER</text>
   <text x="48" y="78" fill="#34d399" font-family="monospace" font-size="16" font-weight="700">omkar@builder</text>
   <text x="190" y="78" fill="#94a3b8" font-family="monospace" font-size="16">:~$</text>
-  <text x="229" y="78" fill="#e2e8f0" font-family="monospace" font-size="16">./wisdom.sh --greek-philosophers</text>
+  <text x="229" y="78" fill="#e2e8f0" font-family="monospace" font-size="16">./mindset.sh --discipline</text>
   <circle cx="510" cy="72" r="3" fill="#34d399"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/></circle>
   <g font-family="'Arial', 'Helvetica Neue', sans-serif" font-style="normal" font-weight="700" letter-spacing=".25" fill="url(#quoteFace)" filter="url(#glow)">
-    <text x="51" y="119" font-size="25" opacity="0">“THE UNEXAMINED LIFE IS NOT WORTH LIVING.”<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
-    <text x="51" y="119" font-size="25" opacity="0">“NO MAN EVER STEPS IN THE SAME RIVER TWICE.”<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
-    <text x="51" y="119" font-size="25" opacity="0">“THE BEGINNING IS THE MOST IMPORTANT PART OF THE WORK.”<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
+    <text x="51" y="119" font-size="25" opacity="0">“YOU HAVE POWER OVER YOUR MIND — NOT OUTSIDE EVENTS.”<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
+    <text x="51" y="119" font-size="25" opacity="0">“WE SUFFER MORE OFTEN IN IMAGINATION THAN IN REALITY.”<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
+    <text x="51" y="119" font-size="25" opacity="0">“FIRST SAY WHAT YOU WOULD BE; THEN DO WHAT YOU HAVE TO DO.”<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
   </g>
-  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— SOCRATES · PLATO, APOLOGY 38a<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
-  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— HERACLITUS · FRAGMENT B12 (COMMON TRANSLATION)<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
-  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— PLATO · REPUBLIC, BOOK II (COMMON TRANSLATION)<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
+  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— MARCUS AURELIUS · MEDITATIONS 12.36<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.28;.32;1" dur="21s" repeatCount="indefinite"/></text>
+  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— SENECA · LETTERS 13.4<animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;.32;.36;.38;.62;.66" dur="21s" repeatCount="indefinite"/></text>
+  <text x="51" y="145" fill="#b9c9c5" font-family="Arial, sans-serif" font-size="12" opacity="0">— EPICTETUS · ENCHIRIDION 51<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.65;.68;.70;.72;.94;.98" dur="21s" repeatCount="indefinite"/></text>
   <path d="M48 155H1050" stroke="#1e3a5f"/>
-  <text x="50" y="170" fill="#8ba3bd" font-family="monospace" font-size="11" letter-spacing="1">THINK DEEPLY  //  QUESTION OFTEN  //  BUILD WITH PURPOSE</text>
+  <text x="50" y="170" fill="#8ba3bd" font-family="monospace" font-size="11" letter-spacing="1">STAY DISCIPLINED  //  ENDURE THE HARD PART  //  KEEP MOVING</text>
   <text x="1050" y="170" fill="#34d399" font-family="monospace" font-size="11" text-anchor="end">[ WISDOM LOADED ]</text>
 </svg>

@@ -169,6 +169,9 @@ Tools and technologies I use across my projects and learning.
   <a href="https://github.com/powaromkar691-del">
     <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Omkar Powar on GitHub" />
   </a>
+  <a href="https://x.com/Omkarpo03641028">
+    <img src="https://img.shields.io/badge/X-%40Omkarpo03641028-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @Omkarpo03641028 on X" />
+  </a>
 
   <br/><br/>
   <sub>Built with curiosity and a continuous-improvement mindset.</sub>

@@ -1,117 +1,101 @@
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="1200"
-  height="280"
-  viewBox="0 0 1200 280"
-  role="img"
-  aria-labelledby="title description"
->
-  <title id="title">Omkar Powar - Profile Banner</title>
-  <desc id="description">
-    Animated blue and cyan gradient banner with the name Omkar Powar.
-  </desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Omkar Powar — Developer Profile</title>
+  <desc id="desc">A premium dark navy technology banner with luminous cyan and violet accents, bold Omkar Powar typography, and an abstract orbital glass-like 3D sphere.</desc>
 
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07111f"/>
-      <stop offset="55%" stop-color="#102c46"/>
-      <stop offset="100%" stop-color="#123d62"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b18"/>
+      <stop offset=".52" stop-color="#0b1830"/>
+      <stop offset="1" stop-color="#111b3a"/>
     </linearGradient>
-
-    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4"/>
-      <stop offset="50%" stop-color="#3b82f6"/>
-      <stop offset="100%" stop-color="#8b5cf6"/>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2=".2">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".48" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
     </linearGradient>
-
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity=".9"/>
+      <stop offset=".42" stop-color="#3b82f6" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity=".8"/>
+    </linearGradient>
+    <radialGradient id="core" cx=".35" cy=".28" r=".8">
+      <stop offset="0" stop-color="#dffaff" stop-opacity=".95"/>
+      <stop offset=".18" stop-color="#38bdf8" stop-opacity=".72"/>
+      <stop offset=".58" stop-color="#2563eb" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#312e81" stop-opacity=".08"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="280" fill="url(#background)"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
 
-  <!-- Decorative circles -->
-  <circle cx="1050" cy="45" r="100"
-          fill="#2563eb" opacity="0.10"/>
-  <circle cx="150" cy="250" r="130"
-          fill="#06b6d4" opacity="0.08"/>
+    <!-- Ambient light -->
+    <ellipse cx="970" cy="150" rx="240" ry="170" fill="#2563eb" opacity=".14" filter="url(#soft)"/>
+    <ellipse cx="1120" cy="20" rx="170" ry="100" fill="#7c3aed" opacity=".12" filter="url(#soft)"/>
+    <path d="M0 260 C250 205 410 325 650 260 S1030 205 1200 245" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="1.2"/>
 
-  <!-- Animated waves -->
-  <path fill="url(#wave)" opacity="0.22">
-    <animate
-      attributeName="d"
-      dur="12s"
-      repeatCount="indefinite"
-      values="
-        M0 175 Q300 110 600 175 T1200 155 V280 H0 Z;
-        M0 150 Q300 210 600 145 T1200 180 V280 H0 Z;
-        M0 175 Q300 110 600 175 T1200 155 V280 H0 Z
-      "
-    />
-  </path>
+    <!-- Left-side identity -->
+    <rect x="72" y="57" width="4" height="28" rx="2" fill="#22d3ee"/>
+    <text x="91" y="76" fill="#8be9f5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">DEVELOPER • BUILDER • PROBLEM SOLVER</text>
 
-  <path fill="url(#wave)" opacity="0.16">
-    <animate
-      attributeName="d"
-      dur="16s"
-      repeatCount="indefinite"
-      values="
-        M0 205 Q300 145 600 205 T1200 190 V280 H0 Z;
-        M0 185 Q300 235 600 185 T1200 215 V280 H0 Z;
-        M0 205 Q300 145 600 205 T1200 190 V280 H0 Z
-      "
-    />
-  </path>
+    <text x="72" y="158" fill="url(#name)" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="1.5">OMKAR</text>
+    <text x="75" y="207" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="500" letter-spacing="10">POWAR</text>
 
-  <!-- Decorative line -->
-  <rect x="440" y="76" width="320" height="3"
-        rx="2" fill="#22d3ee" opacity="0.8"
-        filter="url(#glow)"/>
+    <path d="M75 231H360" stroke="url(#orb)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="365" cy="231" r="3" fill="#67e8f9" filter="url(#glow)"/>
+    <text x="75" y="260" fill="#a5b4c8" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.1">AI  /  FULL-STACK  /  SYSTEMS</text>
 
-  <!-- Main heading -->
-  <text
-    x="600"
-    y="135"
-    text-anchor="middle"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="58"
-    font-weight="800"
-    letter-spacing="5"
-    fill="#ffffff"
-  >
-    OMKAR POWAR
-  </text>
+    <!-- Fine circuit traces -->
+    <g fill="none" stroke="#67e8f9" stroke-opacity=".3" stroke-width="1.2">
+      <path d="M520 68H650L690 108H744"/>
+      <path d="M535 245H640L675 210H720"/>
+      <path d="M840 38V62L870 92"/>
+      <path d="M1090 232H1140V190"/>
+    </g>
+    <g fill="#67e8f9" opacity=".75">
+      <circle cx="744" cy="108" r="2.5"/><circle cx="720" cy="210" r="2.5"/>
+      <circle cx="870" cy="92" r="2.5"/><circle cx="1140" cy="190" r="2.5"/>
+    </g>
 
-  <!-- Subtitle -->
-  <text
-    x="600"
-    y="177"
-    text-anchor="middle"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="19"
-    font-weight="500"
-    letter-spacing="3"
-    fill="#a5f3fc"
-  >
-    BUILDING • LEARNING • EXPLORING
-  </text>
+    <!-- Orbital 3D motif -->
+    <circle cx="940" cy="148" r="92" fill="url(#core)" opacity=".88"/>
+    <circle cx="940" cy="148" r="77" fill="none" stroke="url(#orb)" stroke-width="1.5" opacity=".85"/>
+    <circle cx="940" cy="148" r="61" fill="none" stroke="#bfdbfe" stroke-opacity=".28" stroke-width="1"/>
+    <ellipse cx="940" cy="148" rx="132" ry="43" transform="rotate(-27 940 148)" fill="none" stroke="#67e8f9" stroke-width="2" stroke-opacity=".75"/>
+    <ellipse cx="940" cy="148" rx="118" ry="55" transform="rotate(54 940 148)" fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-opacity=".72"/>
+    <ellipse cx="940" cy="148" rx="104" ry="30" transform="rotate(88 940 148)" fill="none" stroke="#93c5fd" stroke-width="1" stroke-opacity=".5"/>
+    <path d="M885 115C900 79 951 64 985 91C1018 117 1013 170 980 194C951 216 907 203 889 176" fill="none" stroke="#e0f2fe" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="940" cy="148" r="13" fill="#dffaff" opacity=".78" filter="url(#glow)"/>
+    <circle cx="940" cy="148" r="6" fill="#ffffff"/>
 
-  <!-- Bottom accent -->
-  <text
-    x="600"
-    y="235"
-    text-anchor="middle"
-    font-family="Arial, Helvetica, sans-serif"
-    font-size="13"
-    letter-spacing="2"
-    fill="#94a3b8"
-  >
-    AI  /  SOFTWARE ENGINEERING  /  INNOVATION
-  </text>
+    <!-- Orbit points -->
+    <circle cx="1064" cy="93" r="5" fill="#67e8f9" filter="url(#glow)"/>
+    <circle cx="835" cy="192" r="4" fill="#a78bfa" filter="url(#glow)"/>
+    <circle cx="1000" cy="250" r="3" fill="#bfdbfe"/>
+    <circle cx="1085" cy="185" r="2" fill="#e0f2fe"/>
+    <circle cx="817" cy="87" r="2.5" fill="#67e8f9"/>
+
+    <!-- Small stars -->
+    <g fill="#dbeafe">
+      <circle cx="760" cy="48" r="1.5" opacity=".8"/>
+      <circle cx="1110" cy="55" r="1.4" opacity=".65"/>
+      <circle cx="1148" cy="130" r="1.8" opacity=".8"/>
+      <circle cx="790" cy="250" r="1.4" opacity=".6"/>
+      <circle cx="1040" cy="270" r="1.2" opacity=".7"/>
+    </g>
+
+    <text x="1125" y="276" text-anchor="end" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">IDEAS INTO SYSTEMS</text>
+  </g>
 </svg>

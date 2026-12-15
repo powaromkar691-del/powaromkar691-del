@@ -14,14 +14,6 @@
   </p>
 
 
-  <p>
-    <a href="#about">About</a> ·
-    <a href="#featured-projects">Projects</a> ·
-    <a href="#technology-stack">Tech stack</a> ·
-    <a href="#github-activity">GitHub activity</a> ·
-    <a href="#connect">Connect</a>
-  </p>
-
 </div>
 
 ---

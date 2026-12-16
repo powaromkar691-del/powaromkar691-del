@@ -149,23 +149,28 @@ Tools and technologies I use across my projects and learning.
 
 ---
 
-## Connect
+## Let's Connect
 
-<div align="center" id="connect">
+<div align="center">
 
-  <p>Have an interesting idea, a technical challenge or a project to build? Let's connect.</p>
+  <h3>Have an idea worth building?</h3>
+  <p>I'm always interested in meeting developers, exchanging ideas, and collaborating on meaningful projects.</p>
 
   <a href="https://www.linkedin.com/in/omkarpowar1/">
-    <img src="https://img.shields.io/badge/LinkedIn-Omkar%20Powar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Omkar Powar on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" />
   </a>
   <a href="https://github.com/powaromkar691-del">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Omkar Powar on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" />
   </a>
   <a href="https://x.com/Omkarpo03641028">
-    <img src="https://img.shields.io/badge/X-%40Omkarpo03641028-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @Omkarpo03641028 on X" />
+    <img src="https://img.shields.io/badge/X-Follow%20the%20journey-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow me on X" />
   </a>
 
   <br/><br/>
-  <sub>Built with curiosity and a continuous-improvement mindset.</sub>
+
+  <strong>Open to:</strong> Tech discussions&nbsp; • &nbsp;Project collaborations&nbsp; • &nbsp;Learning together
+
+  <br/><br/>
+  <sub>Good ideas become better when we build them together.</sub>
 
 </div>

@@ -31,144 +31,83 @@ I enjoy turning ideas into useful software and exploring how **AI, software engi
 
 ---
 
-## Selected projects
+## Featured Projects
 
 <div align="center">
 
-  <p><strong>A few things I've been building — from applied AI and optimization to interactive 3D and useful web products.</strong></p>
+  <sub>PORTFOLIO</sub>
 
-  <a href="https://github.com/powaromkar691-del/Omkarverse-Sahyadri">
-    <img src="https://img.shields.io/badge/EXPLORE-OMKARVERSE-8B5E3C?style=for-the-badge&logo=three.js&logoColor=white" alt="Explore Omkarverse" />
-  </a>
-  <a href="https://github.com/powaromkar691-del/EnergyOpt">
-    <img src="https://img.shields.io/badge/EXPLORE-ENERGYOPT-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="Explore EnergyOpt" />
-  </a>
-  <a href="https://github.com/powaromkar691-del/interview-coach">
-    <img src="https://img.shields.io/badge/EXPLORE-INTERVIEW_COACH-0F766E?style=for-the-badge&logo=react&logoColor=white" alt="Explore Interview Coach" />
-  </a>
+  <h2>Featured <span>Projects</span></h2>
+  <p>A collection of my recent work showcasing creativity and technical expertise.</p>
 
 </div>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-### 🏰 [OMKARVERSE: RAIGAD](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)
-
-**An interactive 3D heritage experience.**
-
-Explore a browser-based interpretation of Raigad Fort, discover thirteen landmarks, and learn about the fort through an immersive real-time environment.
-
-<p>
-  <img src="https://img.shields.io/badge/3D-Interactive-8B5E3C?style=flat-square" alt="Interactive 3D" />
-  <img src="https://img.shields.io/badge/Status-Live-238636?style=flat-square" alt="Live" />
-</p>
-
-**Built with:** Next.js · React · TypeScript · Three.js · React Three Fiber · Rapier
-
-[↗ Live experience](https://omkarverse-sahyadri.onrender.com/) · [Source code](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)
-
+    <td width="33.33%" valign="top">
+      <a href="https://omkarverse-sahyadri.onrender.com/">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://omkarverse-sahyadri.onrender.com/" width="100%" alt="Omkarverse Raigad project preview" />
+      </a>
+      <p><sub>3D EXPERIENCE&nbsp; · &nbsp;NEXT.JS</sub></p>
+      <h3>Omkarverse: Raigad</h3>
+      <p>An interactive 3D heritage experience exploring Raigad Fort through immersive environments and landmark discovery.</p>
+      <p><a href="https://omkarverse-sahyadri.onrender.com/">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/Omkarverse-Sahyadri">GitHub ↗</a></p>
     </td>
-    <td width="50%" valign="top">
-
-### ⚡ [EnergyOpt](https://github.com/powaromkar691-del/EnergyOpt)
-
-**Predictive energy optimization and decision intelligence.**
-
-Forecast electricity demand, detect unusual consumption, model time-of-day tariffs, and generate cost-aware load-shifting recommendations for campuses and similar facilities.
-
-<p>
-  <img src="https://img.shields.io/badge/AI_&_Optimization-Forecasting-2563EB?style=flat-square" alt="Forecasting and optimization" />
-  <img src="https://img.shields.io/badge/Backend-API-64748B?style=flat-square" alt="API" />
-</p>
-
-**Built with:** Python · FastAPI · LightGBM · PuLP
-
-[Source code](https://github.com/powaromkar691-del/EnergyOpt)
-
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/powaromkar691-del/EnergyOpt">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://github.com/powaromkar691-del/EnergyOpt" width="100%" alt="EnergyOpt project preview" />
+      </a>
+      <p><sub>AI / ML&nbsp; · &nbsp;PYTHON</sub></p>
+      <h3>EnergyOpt</h3>
+      <p>Predictive energy intelligence for demand forecasting, anomaly detection, tariff modelling and cost-aware optimization.</p>
+      <p><a href="https://github.com/powaromkar691-del/EnergyOpt">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/EnergyOpt">GitHub ↗</a></p>
+    </td>
+    <td width="33.33%" valign="top">
+      <a href="https://interview-coach-frontend-jz9i.onrender.com/">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://interview-coach-frontend-jz9i.onrender.com/" width="100%" alt="Interview Coach project preview" />
+      </a>
+      <p><sub>SAAS&nbsp; · &nbsp;REACT&nbsp; · &nbsp;AI</sub></p>
+      <h3>Interview Coach</h3>
+      <p>An interview preparation workspace with mock interviews, resume analysis, evaluation reports and personalized practice.</p>
+      <p><a href="https://interview-coach-frontend-jz9i.onrender.com/">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/interview-coach">GitHub ↗</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-
-### 🎯 [Interview Coach](https://github.com/powaromkar691-del/interview-coach)
-
-**An AI-assisted interview preparation workspace.**
-
-Prepare with mock interviews, evaluation and reports, resume analysis, technical practice, interview history, and a personalized learning roadmap.
-
-<p>
-  <img src="https://img.shields.io/badge/Full_Stack-Application-0F766E?style=flat-square" alt="Full stack" />
-  <img src="https://img.shields.io/badge/Deployment-Render-64748B?style=flat-square" alt="Render deployment" />
-</p>
-
-**Built with:** React · TypeScript · Python · FastAPI · MongoDB · Gemini
-
-[↗ Live demo](https://interview-coach-frontend-jz9i.onrender.com/) · [Source code](https://github.com/powaromkar691-del/interview-coach)
-
+    <td width="33.33%" valign="top">
+      <a href="https://super-sawine-41cad4.netlify.app/">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://super-sawine-41cad4.netlify.app/" width="100%" alt="NetworkOS project preview" />
+      </a>
+      <p><sub>WEB APP&nbsp; · &nbsp;PRIVACY</sub></p>
+      <h3>NetworkOS</h3>
+      <p>A privacy-focused professional network insights concept for exploring connections and understanding relationship data.</p>
+      <p><a href="https://super-sawine-41cad4.netlify.app/">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/network_os">GitHub ↗</a></p>
     </td>
-    <td width="50%" valign="top">
-
-### 🌐 [NetworkOS](https://github.com/powaromkar691-del/network_os)
-
-**A privacy-focused professional network insights concept.**
-
-A browser-based project exploring how exported professional-network data can be transformed into a more useful view of connections and relationships.
-
-<p>
-  <img src="https://img.shields.io/badge/Frontend- Web_App-7C3AED?style=flat-square" alt="Web app" />
-  <img src="https://img.shields.io/badge/Focus-Privacy-64748B?style=flat-square" alt="Privacy focus" />
-</p>
-
-**Built with:** React · Vite · Tailwind CSS
-
-[↗ Live demo](https://super-sawine-41cad4.netlify.app/) · [Source code](https://github.com/powaromkar691-del/network_os)
-
+    <td width="33.33%" valign="top">
+      <a href="https://melodic-daffodil-4a866d.netlify.app/">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://melodic-daffodil-4a866d.netlify.app/" width="100%" alt="CampusCare project preview" />
+      </a>
+      <p><sub>EDTECH&nbsp; · &nbsp;DASHBOARD</sub></p>
+      <h3>CampusCare</h3>
+      <p>A campus complaint portal interface for submitting concerns, tracking progress and exploring operational dashboards.</p>
+      <p><a href="https://melodic-daffodil-4a866d.netlify.app/">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/CampusCare">GitHub ↗</a></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🏫 [CampusCare](https://github.com/powaromkar691-del/CampusCare)
-
-**A campus complaint management portal.**
-
-A role-oriented interface for submitting and tracking campus concerns, reviewing complaint activity, and exploring operational dashboards and analytics.
-
-<p>
-  <img src="https://img.shields.io/badge/Frontend-Responsive-0D9488?style=flat-square" alt="Responsive frontend" />
-  <img src="https://img.shields.io/badge/Demo-Frontend_Only-D97706?style=flat-square" alt="Frontend demo" />
-</p>
-
-**Built with:** React · TypeScript · Vite · Tailwind CSS · Recharts
-
-[↗ Live demo](https://melodic-daffodil-4a866d.netlify.app/) · [Source code](https://github.com/powaromkar691-del/CampusCare)
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🏛️ [CivicEase](https://github.com/powaromkar691-del/civicease-public-service-portal)
-
-**A public-service portal interface concept.**
-
-A responsive frontend concept for bringing service discovery, application tracking, citizen tools, grievance reporting, and administrative views into one place.
-
-<p>
-  <img src="https://img.shields.io/badge/Project-UI_Concept-64748B?style=flat-square" alt="UI concept" />
-  <img src="https://img.shields.io/badge/Focus-Public_Services-2563EB?style=flat-square" alt="Public services" />
-</p>
-
-**Built with:** HTML · CSS · JavaScript
-
-[Source code](https://github.com/powaromkar691-del/civicease-public-service-portal)
-
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/powaromkar691-del/civicease-public-service-portal">
+        <img src="https://image.thum.io/get/width/900/crop/560/noanimate/https://github.com/powaromkar691-del/civicease-public-service-portal" width="100%" alt="CivicEase project preview" />
+      </a>
+      <p><sub>CIVIC TECH&nbsp; · &nbsp;WEB UI</sub></p>
+      <h3>CivicEase</h3>
+      <p>A public-service portal concept bringing service discovery, citizen tools and grievance reporting into one interface.</p>
+      <p><a href="https://github.com/powaromkar691-del/civicease-public-service-portal">View Project →</a> &nbsp; <a href="https://github.com/powaromkar691-del/civicease-public-service-portal">GitHub ↗</a></p>
     </td>
   </tr>
 </table>
 
 <div align="center">
 
-  <a href="https://github.com/powaromkar691-del?tab=repositories"><strong>Explore all repositories →</strong></a>
+  <a href="https://github.com/powaromkar691-del?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Projects-→-8B5CF6?style=for-the-badge&labelColor=2563EB" alt="View all projects" />
+  </a>
 
 </div>
 

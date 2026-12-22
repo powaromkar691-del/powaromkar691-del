@@ -99,6 +99,16 @@ Tools and technologies I use across my projects and learning.
 </div>
 
 
+### Repository-wide commit activity
+
+<div align="center">
+  <img src="./assets/commit-activity.svg" width="100%" alt="Daily commits across repositories over the last 365 days, deduplicated by commit SHA" />
+</div>
+
+This chart combines attributed commits from repositories owned by this account, including non-default branches, and deduplicates repeated commits by SHA. It refreshes automatically through GitHub Actions.
+
+**Coverage note:** GitHub can attribute commits only when the author email is linked to this account. Public repository history is included; private-repository history requires an `ACTIVITY_TOKEN` repository secret with read-only Contents access.
+
 ### Contribution calendar 
 
 <div align="center">

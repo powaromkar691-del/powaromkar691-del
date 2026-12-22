@@ -32,17 +32,18 @@ I enjoy turning ideas into useful software and exploring how **AI, software engi
 
 ## Featured Projects
 
-A focused selection of work across applied AI, full-stack engineering, 3D experiences, optimisation and privacy-first software.
+Selected projects demonstrating applied AI, product engineering, 3D development, optimisation and privacy-first data tools.
 
-| Project | What it does |
-|:--|:--|
-| **NousDūta** | Gmail assistant for organising conversations, extracting follow-ups and preparing drafts for review. **Stack:** TypeScript, Node.js, Gmail API, OpenAI, PostgreSQL. **[Source](https://github.com/powaromkar691-del/nous-duta)** |
-| **Northstar Studio** | AI-assisted agency workspace for business discovery, lead workflows and website delivery. **Stack:** TypeScript, Next.js, Fastify, Prisma, PostgreSQL. **[Source](https://github.com/powaromkar691-del/ai-website-agency)** |
-| **Omkarverse: Raigad** | Interactive 3D exploration of Raigad Fort, heritage landmarks and contextual storytelling. **Stack:** Next.js, React, Three.js, React Three Fiber. **[Live](https://omkarverse-sahyadri.onrender.com/)** · **[Source](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)** |
-| **Interview Coach** | Interview preparation with mock sessions, resume analysis, evaluation reports and learning paths. **Stack:** React, TypeScript, FastAPI, MongoDB, Gemini. **[Live](https://interview-coach-frontend-jz9i.onrender.com/)** · **[Source](https://github.com/powaromkar691-del/interview-coach)** |
-| **EnergyOpt** | Energy forecasting, anomaly detection, tariff modelling and load-shifting optimisation. **Stack:** Python, LightGBM, PuLP, FastAPI. **[Source](https://github.com/powaromkar691-del/EnergyOpt)** |
-| **NetworkOS** | Local-first LinkedIn network insights from user-exported data, including relationship and profile-gap analysis. **Stack:** React, Vite, JavaScript, Tailwind CSS. **[Live](https://super-sawine-41cad4.netlify.app/)** · **[Source](https://github.com/powaromkar691-del/NetworkOS_)** |
-| **CampusCare** | Campus complaint submission, progress tracking and operational dashboards; currently a frontend demo. **Stack:** React, TypeScript, Vite, Tailwind CSS, Recharts. **[Live](https://melodic-daffodil-4a866d.netlify.app/)** · **[Source](https://github.com/powaromkar691-del/CampusCare)** |
+| Project | Overview | Technology & links |
+|:--|:--|:--|
+| **NousDūta**<br><sub>AI · Productivity</sub> | A review-first Gmail assistant that organises conversations, identifies follow-ups and prepares reply drafts for approval. | `TypeScript` · `Node.js` · `Gmail API` · `OpenAI` · `PostgreSQL`<br>[Repository ↗](https://github.com/powaromkar691-del/nous-duta) |
+| **Northstar Studio**<br><sub>AI · Agency operations</sub> | An AI-assisted workspace for business discovery, lead workflows and coordinating website delivery. | `TypeScript` · `Next.js` · `Fastify` · `Prisma` · `PostgreSQL`<br>[Repository ↗](https://github.com/powaromkar691-del/ai-website-agency) |
+| **Omkarverse: Raigad**<br><sub>3D · Digital heritage</sub> | An interactive 3D interpretation of Raigad Fort, featuring an explorable environment, heritage landmarks and contextual storytelling. | `Next.js` · `React` · `Three.js` · `React Three Fiber`<br>[Live experience ↗](https://omkarverse-sahyadri.onrender.com/) · [Repository ↗](https://github.com/powaromkar691-del/Omkarverse-Sahyadri) |
+| **Interview Coach**<br><sub>Applied AI · EdTech</sub> | An interview-preparation platform with mock sessions, resume analysis, evaluation reports, practice history and learning paths. | `React` · `TypeScript` · `FastAPI` · `MongoDB` · `Gemini`<br>[Live app ↗](https://interview-coach-frontend-jz9i.onrender.com/) · [Repository ↗](https://github.com/powaromkar691-del/interview-coach) |
+| **EnergyOpt**<br><sub>ML · Optimisation</sub> | An energy decision-support tool combining consumption forecasting, anomaly detection, tariff modelling and load-shifting optimisation. | `Python` · `LightGBM` · `PuLP` · `FastAPI`<br>[Repository ↗](https://github.com/powaromkar691-del/EnergyOpt) |
+| **NetworkOS**<br><sub>Privacy · Data insights</sub> | A local-first LinkedIn network intelligence dashboard that analyses user-exported data to surface relationship insights, mentor opportunities and profile gaps. | `React` · `Vite` · `JavaScript` · `Tailwind CSS` · `JSZip`<br>[Live app ↗](https://super-sawine-41cad4.netlify.app/) · [Repository ↗](https://github.com/powaromkar691-del/NetworkOS_) |
+| **CampusCare**<br><sub>Full-stack · Campus tools</sub> | A campus complaint-management interface for submitting concerns, tracking progress and exploring operational dashboards. Current version is a frontend demo. | `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Recharts`<br>[Live demo ↗](https://melodic-daffodil-4a866d.netlify.app/) · [Repository ↗](https://github.com/powaromkar691-del/CampusCare) |
+
 
 
 <div align="center">

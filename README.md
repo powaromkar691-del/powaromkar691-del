@@ -161,7 +161,7 @@ Tools and technologies I use across my projects and learning.
 
 </div>
 
-This graph is generated from GitHub's commit search across repositories, rather than only the profile repository. It includes commits GitHub can associate with this account, deduplicates the same SHA when it appears in forks, and refreshes daily through GitHub Actions. The workflow queries monthly date windows and splits dense windows to avoid GitHub's 1,000-result search cap.
+This graph combines GitHub's cross-repository commit search with a scan of every branch in repositories owned by this account. It deduplicates repeated fork/branch copies by SHA and refreshes daily through GitHub Actions. GitHub's search API is limited to default branches; the additional branch scan fills that gap for owned repositories. Monthly date windows are split when needed to stay below GitHub's 1,000-result search cap.
 
 **Attribution note:** GitHub can only associate a commit with this account when the commit author email is linked to the GitHub account. Add every email used for Git commits under GitHub **Settings → Emails**. To include private-repository commits, add a fine-grained personal access token as the profile repository secret `ACTIVITY_TOKEN` with read-only **Contents** access to those repositories; without it, the workflow can only see public commits.
 

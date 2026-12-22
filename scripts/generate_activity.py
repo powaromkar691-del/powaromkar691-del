@@ -25,7 +25,7 @@ REQUEST_INTERVAL = 2.1
 _last_request = 0.0
 
 
-def github_get(url: str) -> dict:
+def github_get(url: str, allow_missing: bool = False) -> dict:
     global _last_request
     delay = REQUEST_INTERVAL - (time.monotonic() - _last_request)
     if delay > 0:
@@ -47,6 +47,8 @@ def github_get(url: str) -> dict:
         except HTTPError as error:
             _last_request = time.monotonic()
             body = error.read().decode("utf-8", errors="replace")
+            if allow_missing and error.code in (404, 409):
+                return []
             if error.code in (403, 429) and attempt < 3:
                 retry_after = error.headers.get("Retry-After")
                 reset_at = error.headers.get("X-RateLimit-Reset")
@@ -206,6 +208,92 @@ def build_svg(counts: Counter, total: int, repository_count: int, today: date, s
     return ET.tostring(root, encoding="unicode")
 
 
+
+def collect_owned_repository_branches(start: date, end: date, commits: dict[str, tuple[date, str]]) -> None:
+    """Also include every branch in repositories owned by this account.
+
+    Commit search is limited to default branches. The per-repository commits
+    endpoint adds reachable commits from non-default branches in owned repos.
+    """
+    since = f"{start.isoformat()}T00:00:00Z"
+    until = f"{end.isoformat()}T23:59:59Z"
+    repo_page = 1
+
+    while True:
+        repositories = github_get(
+            API + f"/users/{USERNAME}/repos?" + urlencode({
+                "type": "owner", "sort": "pushed", "per_page": 100, "page": repo_page
+            }),
+            allow_missing=True,
+        )
+        if not repositories:
+            break
+
+        for repository in repositories:
+            full_name = repository.get("full_name")
+            if not full_name:
+                continue
+
+            branch_page = 1
+            while True:
+                branches = github_get(
+                    API + f"/repos/{full_name}/branches?" + urlencode({
+                        "per_page": 100, "page": branch_page
+                    }),
+                    allow_missing=True,
+                )
+                if not branches:
+                    break
+
+                for branch in branches:
+                    branch_name = branch.get("name")
+                    if not branch_name:
+                        continue
+
+                    commit_page = 1
+                    while True:
+                        payload = github_get(
+                            API + f"/repos/{full_name}/commits?" + urlencode({
+                                "sha": branch_name,
+                                "author": USERNAME,
+                                "since": since,
+                                "until": until,
+                                "per_page": 100,
+                                "page": commit_page,
+                            }),
+                            allow_missing=True,
+                        )
+                        if not payload:
+                            break
+
+                        for item in payload:
+                            sha = item.get("sha")
+                            commit = item.get("commit", {})
+                            raw_date = (
+                                (commit.get("author") or {}).get("date")
+                                or (commit.get("committer") or {}).get("date")
+                            )
+                            if not sha or not raw_date:
+                                continue
+                            try:
+                                commit_date = datetime.fromisoformat(raw_date.replace("Z", "+00:00")).date()
+                            except ValueError:
+                                continue
+                            commits.setdefault(sha, (commit_date, full_name))
+
+                        if len(payload) < 100:
+                            break
+                        commit_page += 1
+
+                if len(branches) < 100:
+                    break
+                branch_page += 1
+
+        if len(repositories) < 100:
+            break
+        repo_page += 1
+
+
 def main() -> None:
     if not USERNAME:
         raise RuntimeError("GITHUB_USERNAME is required")
@@ -219,6 +307,7 @@ def main() -> None:
     for range_start, range_end in month_ranges(start, today):
         search_range(range_start, range_end, commits)
 
+    collect_owned_repository_branches(start, today, commits)
     counts = Counter(commit_date for commit_date, _ in commits.values())
     repositories = {repository for _, repository in commits.values()}
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)

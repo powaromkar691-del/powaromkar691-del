@@ -32,17 +32,18 @@ I enjoy turning ideas into useful software and exploring how **AI, software engi
 
 ## Featured Projects
 
-A selected portfolio of projects across applied AI, full-stack engineering, 3D experiences, data optimisation and privacy-focused software.
+A focused selection of work across applied AI, full-stack engineering, 3D experiences, optimisation and privacy-first software.
 
-| Project | Overview, stack and links |
+| Project | What it does |
 |:--|:--|
-| **NousDūta** | A review-first Gmail assistant that organises important conversations, extracts follow-ups and prepares reply drafts for approval. It does not send emails automatically.<br><br>**Stack:** TypeScript · Node.js · Gmail API · OpenAI · PostgreSQL · Render<br>**Links:** [Repository](https://github.com/powaromkar691-del/nous-duta) |
-| **Northstar Studio** | An AI-assisted agency operations platform for business discovery, lead workflows and coordinating website delivery. Some advanced workflow areas remain in development.<br><br>**Stack:** TypeScript · Next.js · Fastify · Prisma · PostgreSQL<br>**Links:** [Repository](https://github.com/powaromkar691-del/ai-website-agency) |
-| **Omkarverse: Raigad** | An interactive 3D interpretation of Raigad Fort, with an explorable environment, heritage landmarks and contextual storytelling.<br><br>**Stack:** Next.js · React · Three.js · React Three Fiber · TypeScript<br>**Links:** [Live experience](https://omkarverse-sahyadri.onrender.com/) · [Repository](https://github.com/powaromkar691-del/Omkarverse-Sahyadri) |
-| **Interview Coach** | An AI-assisted interview preparation platform with mock interviews, resume analysis, evaluation reports, practice history and personalised learning paths.<br><br>**Stack:** React · TypeScript · FastAPI · MongoDB · Gemini<br>**Links:** [Live app](https://interview-coach-frontend-jz9i.onrender.com/) · [Repository](https://github.com/powaromkar691-del/interview-coach) |
-| **EnergyOpt** | A predictive energy decision-support tool combining consumption forecasting, anomaly detection, tariff modelling and cost-aware load-shifting optimisation.<br><br>**Stack:** Python · LightGBM · PuLP · FastAPI<br>**Links:** [Repository](https://github.com/powaromkar691-del/EnergyOpt) |
-| **NetworkOS** | A privacy-first LinkedIn network intelligence dashboard that analyses a user's exported data locally, surfacing relationship insights, mentor opportunities and profile gaps.<br><br>**Stack:** React · Vite · JavaScript · Tailwind CSS · JSZip<br>**Links:** [Live app](https://super-sawine-41cad4.netlify.app/) · [Repository](https://github.com/powaromkar691-del/NetworkOS_) |
-| **CampusCare** | A campus complaint-management interface for submitting concerns, tracking progress and exploring operational dashboards. The current version is a frontend demonstration.<br><br>**Stack:** React · TypeScript · Vite · Tailwind CSS · Recharts<br>**Links:** [Live demo](https://melodic-daffodil-4a866d.netlify.app/) · [Repository](https://github.com/powaromkar691-del/CampusCare) |
+| **NousDūta** | Gmail assistant for organising conversations, extracting follow-ups and preparing drafts for review. **Stack:** TypeScript, Node.js, Gmail API, OpenAI, PostgreSQL. **[Source](https://github.com/powaromkar691-del/nous-duta)** |
+| **Northstar Studio** | AI-assisted agency workspace for business discovery, lead workflows and website delivery. **Stack:** TypeScript, Next.js, Fastify, Prisma, PostgreSQL. **[Source](https://github.com/powaromkar691-del/ai-website-agency)** |
+| **Omkarverse: Raigad** | Interactive 3D exploration of Raigad Fort, heritage landmarks and contextual storytelling. **Stack:** Next.js, React, Three.js, React Three Fiber. **[Live](https://omkarverse-sahyadri.onrender.com/)** · **[Source](https://github.com/powaromkar691-del/Omkarverse-Sahyadri)** |
+| **Interview Coach** | Interview preparation with mock sessions, resume analysis, evaluation reports and learning paths. **Stack:** React, TypeScript, FastAPI, MongoDB, Gemini. **[Live](https://interview-coach-frontend-jz9i.onrender.com/)** · **[Source](https://github.com/powaromkar691-del/interview-coach)** |
+| **EnergyOpt** | Energy forecasting, anomaly detection, tariff modelling and load-shifting optimisation. **Stack:** Python, LightGBM, PuLP, FastAPI. **[Source](https://github.com/powaromkar691-del/EnergyOpt)** |
+| **NetworkOS** | Local-first LinkedIn network insights from user-exported data, including relationship and profile-gap analysis. **Stack:** React, Vite, JavaScript, Tailwind CSS. **[Live](https://super-sawine-41cad4.netlify.app/)** · **[Source](https://github.com/powaromkar691-del/NetworkOS_)** |
+| **CampusCare** | Campus complaint submission, progress tracking and operational dashboards; currently a frontend demo. **Stack:** React, TypeScript, Vite, Tailwind CSS, Recharts. **[Live](https://melodic-daffodil-4a866d.netlify.app/)** · **[Source](https://github.com/powaromkar691-del/CampusCare)** |
+
 
 <div align="center">
 
@@ -104,16 +105,6 @@ Tools and technologies I use across my projects and learning.
 
 </div>
 
-
-### Repository-wide commit activity
-
-<div align="center">
-  <img src="./assets/commit-activity.svg" width="100%" alt="Daily commits across repositories over the last 365 days, deduplicated by commit SHA" />
-</div>
-
-This chart combines attributed commits from repositories owned by this account, including non-default branches, and deduplicates repeated commits by SHA. It refreshes automatically through GitHub Actions.
-
-**Coverage note:** GitHub can attribute commits only when the author email is linked to this account. Public repository history is included; private-repository history requires an `ACTIVITY_TOKEN` repository secret with read-only Contents access.
 
 ### Contribution calendar 
 

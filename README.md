@@ -84,6 +84,17 @@ Tools and technologies I use across my projects and learning.
 
 ## GitHub activity
 
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub profile statistics, including all-time commits" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used programming languages" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=powaromkar691-del&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
 ### Repository-wide commit activity
 
 <div align="center">

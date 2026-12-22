@@ -86,7 +86,7 @@ Tools and technologies I use across my projects and learning.
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub profile statistics, including all-time commits" />
+  <img height="165" src="./assets/profile-stats.svg" alt="GitHub profile statistics with current-year commits" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used programming languages" />
 
   <br/>

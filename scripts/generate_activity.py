@@ -27,7 +27,8 @@ _last_request = 0.0
 
 def github_get(url: str, allow_missing: bool = False) -> dict:
     global _last_request
-    delay = REQUEST_INTERVAL - (time.monotonic() - _last_request)
+    interval = REQUEST_INTERVAL if "/search/commits?" in url else 0.15
+    delay = interval - (time.monotonic() - _last_request)
     if delay > 0:
         time.sleep(delay)
 

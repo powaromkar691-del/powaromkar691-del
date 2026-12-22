@@ -96,7 +96,7 @@ Tools and technologies I use across my projects and learning.
 </div>
 
 
-### Contribution calendar animation
+### Contribution calendar 
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/powaromkar691-del/powaromkar691-del/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution calendar snake" />

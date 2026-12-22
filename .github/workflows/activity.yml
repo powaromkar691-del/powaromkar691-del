@@ -31,6 +31,17 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Generate GitHub profile stats card
+        id: profile_stats
+        uses: stats-organization/github-readme-stats-action@v2
+        continue-on-error: true
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true
+          path: assets/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: Generate repository-wide activity graph
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}

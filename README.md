@@ -91,21 +91,18 @@ Tools and technologies I use across my projects and learning.
 ## GitHub activity
 
 <div align="center">
-
-  <p>
-    <img src="./assets/profile-stats.svg" width="467" alt="GitHub profile statistics with current-year commits" />
-  </p>
-
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" width="320" alt="Most used programming languages" />
-  </p>
-
-  <p>
-    <img src="https://streak-stats.demolab.com?user=powaromkar691-del&theme=tokyonight&hide_border=true" width="495" alt="GitHub contribution streak" />
-  </p>
-
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="./assets/profile-stats.svg" width="390" alt="GitHub profile statistics with current-year commits" />
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" width="270" alt="Most used programming languages" />
+      </td>
+    </tr>
+  </table>
+  <img src="https://streak-stats.demolab.com?user=powaromkar691-del&theme=tokyonight&hide_border=true" width="420" alt="GitHub contribution streak" />
 </div>
-
 
 ### Contribution calendar 
 

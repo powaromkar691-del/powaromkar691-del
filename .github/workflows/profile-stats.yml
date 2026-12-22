@@ -24,7 +24,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate all-time GitHub stats card
+      - name: Generate current-year GitHub stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats

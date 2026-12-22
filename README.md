@@ -144,7 +144,7 @@ Tools and technologies I use across my projects and learning.
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=powaromkar691-del&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub profile statistics, including all-time commits" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=powaromkar691-del&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used programming languages" />
 
   <br/>
@@ -153,10 +153,22 @@ Tools and technologies I use across my projects and learning.
 
 </div>
 
-### Contribution graph
+### Repository-wide commit activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/powaromkar691-del/powaromkar691-del/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
+
+  <img src="./assets/commit-activity.svg" width="100%" alt="Daily commits across GitHub repositories over the last 365 days, deduplicated by commit SHA" />
+
+</div>
+
+This graph is generated from GitHub's commit search across repositories, rather than only the profile repository. It includes commits GitHub can associate with this account, deduplicates the same SHA when it appears in forks, and refreshes daily through GitHub Actions. The workflow queries monthly date windows and splits dense windows to avoid GitHub's 1,000-result search cap.
+
+**Attribution note:** GitHub can only associate a commit with this account when the commit author email is linked to the GitHub account. Add every email used for Git commits under GitHub **Settings → Emails**. To include private-repository commits, add a fine-grained personal access token as the profile repository secret `ACTIVITY_TOKEN` with read-only **Contents** access to those repositories; without it, the workflow can only see public commits.
+
+### Official contribution snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/powaromkar691-del/powaromkar691-del/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution calendar snake" />
 </div>
 
 ---

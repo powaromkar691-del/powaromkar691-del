@@ -44,5 +44,6 @@ jobs:
           git add assets/commit-activity.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh GitHub commit activity"
+            git pull --rebase origin main
             git push
           fi

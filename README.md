@@ -58,32 +58,45 @@ Selected projects demonstrating applied AI, product engineering, 3D development,
 
 ## Technology stack
 
-Tools and technologies I use across my projects and learning.
+A visual overview of technologies used across my projects and current engineering work.
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp&perline=2" height="48" alt="Python and C++" />
-  <img src="https://skillicons.dev/icons?i=js,ts&perline=2" height="48" alt="JavaScript and TypeScript" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript&perline=4&theme=dark" height="52" alt="Python, C++, JavaScript and TypeScript" />
 </p>
 
 ### Frontend and 3D
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html&perline=4" height="48" alt="React, Next.js, Vite and HTML" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=css,tailwind,threejs&perline=3" height="48" alt="CSS, Tailwind CSS and Three.js" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind,threejs&perline=7&theme=dark" height="52" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS and Three.js" />
 </p>
 
-### Backend, data and developer tools
+### Backend and APIs
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,mongodb,git&perline=3" height="48" alt="FastAPI, MongoDB and Git" />
-  <img src="https://skillicons.dev/icons?i=github,vscode&perline=2" height="48" alt="GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,express&perline=3&theme=dark" height="52" alt="Node.js, FastAPI and Express" />
 </p>
 
-### AI, data science and optimization
+### Databases and data
 <p>
-  <code>Gemini</code> · <code>LightGBM</code> · <code>pandas</code> · <code>NumPy</code> · <code>PuLP</code>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma&perline=3&theme=dark" height="52" alt="MongoDB, PostgreSQL and Prisma" />
+</p>
 
+### AI, machine learning and optimisation
+<p>
+  <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="28" alt="OpenAI" /></a>
+  <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="28" alt="Google Gemini" /></a>
+  <a href="https://lightgbm.readthedocs.io/"><img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=leaflet&logoColor=white" height="28" alt="LightGBM" /></a>
+  <a href="https://coin-or.github.io/pulp/"><img src="https://img.shields.io/badge/PuLP-Optimization-5865F2?style=for-the-badge" height="28" alt="PuLP optimization" /></a>
+  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="pandas" /></a>
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy" /></a>
+</p>
+
+### Developer tools and platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&perline=4&theme=dark" height="52" alt="Git, GitHub, Visual Studio Code and Docker" />
+</p>
+<p>
+  <a href="https://www.gmail.com/"><img src="https://img.shields.io/badge/Gmail%20API-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail API" /></a>
+  <a href="https://www.postman.com/"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" height="28" alt="Postman" /></a>
 </p>
 
 ---
